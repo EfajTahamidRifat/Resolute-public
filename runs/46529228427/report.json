@@ -1,0 +1,98 @@
+[
+  {
+    "test": "01-install",
+    "passed": true,
+    "detail": "Success",
+    "screenshot": null
+  },
+  {
+    "test": "02-launch",
+    "passed": true,
+    "detail": "process id 4486; first window: Window{5a8c6c5 u0 com.resolute.browser/com.google.android.apps.chrome.Main}; rebuilt with: com.android.internal.display.cutout.emulation.corner",
+    "screenshot": "02-launch.png"
+  },
+  {
+    "test": "03-load-example",
+    "passed": true,
+    "detail": "page title: Example Domain",
+    "screenshot": "03-example.png"
+  },
+  {
+    "test": "04-load-wikipedia",
+    "passed": true,
+    "detail": "page text found",
+    "screenshot": "04-wikipedia.png"
+  },
+  {
+    "test": "05-store-install-ublock-lite",
+    "passed": true,
+    "detail": "clicked 'Add to Chrome', install confirmed",
+    "screenshot": "05-ublock-installed.png"
+  },
+  {
+    "test": "06-store-install-metamask",
+    "passed": true,
+    "detail": "clicked 'Add to Chrome', install confirmed",
+    "screenshot": "06-metamask-installed.png"
+  },
+  {
+    "test": "07-extensions-listed",
+    "passed": true,
+    "detail": "uBlock Origin Lite page opens: True; MetaMask running: True",
+    "screenshot": null
+  },
+  {
+    "test": "08-wallet-opens",
+    "passed": true,
+    "detail": "provider: yes (isMetaMask=true); result: waiting for wallet; screens: org.chromium.chrome.browser.customtabs.TranslucentCustomTabActivity > com.google.android.apps.chrome.Main; MetaMask pages opened: ['chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn/home.html#/onboarding/welcome']",
+    "screenshot": "08-after.png"
+  },
+  {
+    "test": "09-wallet-setup",
+    "passed": true,
+    "detail": "ended on /; clicked: ['Create a new wallet', 'Use Secret Recovery Phrase', 'Create password', 'Remind me later', 'Continue', 'Open wallet']; last screen buttons: ['Open wallet', 'Manage default settings']",
+    "screenshot": "09-wallet.png"
+  },
+  {
+    "test": "10-wallet-approve",
+    "passed": false,
+    "detail": "popup: never opened; screens: com.google.android.apps.chrome.Main; approve clicks: []; dApp: result: error -32002 Request of type 'wallet_requestPermissions' already pending for origin http://localhost:8765. Please wait.",
+    "screenshot": "10-after.png"
+  },
+  {
+    "test": "11-wallet-after-cleanup",
+    "passed": false,
+    "detail": "closed first: ['(empty)', 'chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn/home.html#/', 'chrome-extension://nkbihfbeogaeaoehlefnkodbefgpgknn/home.html#/']; popup: never opened; approve clicks: []; dApp: result: error -32002 Request of type 'wallet_requestPermissions' already pending for origin http://localhost:8765. Please wait.",
+    "screenshot": "11-after.png"
+  },
+  {
+    "test": "12-open-extension-from-toolbar",
+    "passed": false,
+    "detail": "MetaMask pages opened: none; other new: []",
+    "screenshot": "12-popup.png"
+  },
+  {
+    "test": "13-resolute-home",
+    "passed": true,
+    "detail": "new tab: chrome://newtab/; page: {\"rank\":\"Level 3 \u00b7 Navigator\",\"quests\":8,\"tour\":true,\"picks\":6,\"url\":\"chrome-extension://aaddcaaaojbkjailacplbnladfhcnabm/index.html\"}; toolbar centres: {'home_button': 1783.5, 'extensions_menu_button': 1783.5, 'tab_switcher_button': 1783.5, 'menu_button': 1783.5}; app menu width: 984; default-browser item visible: True; wallet in bar: True",
+    "screenshot": "13-home.png"
+  },
+  {
+    "test": "15-tabs-and-workspaces",
+    "passed": true,
+    "detail": "switcher opened: True; says Workspace: True; menu: ",
+    "screenshot": "15-tabs.png"
+  },
+  {
+    "test": "16-shield-blocks-scam-site",
+    "passed": true,
+    "detail": "warning shown: This looks like a scam site; shield info: {\"sites\":120775,\"stopped\":1,\"updated\":1796078566930}",
+    "screenshot": "16-shield.png"
+  },
+  {
+    "test": "14-home-survives-rebuild",
+    "passed": true,
+    "detail": "font bigger: Window{5a8c6c5 u0 com.resolute.browser/com.google.android.apps.chrome.Main}; font normal: Window{5a8c6c5 u0 com.resolute.browser/com.google.android.apps.chrome.Main}; restart: Window{187c198 u0 com.resolute.browser/com.google.android.apps.chrome.Main}; still on start-up screen: False; Resolute Home tab title: 'New tab'",
+    "screenshot": "14-restart.png"
+  }
+]

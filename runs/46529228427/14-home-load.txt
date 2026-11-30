@@ -1,0 +1,2 @@
+11-30 22:41:44.370 I/cr_NewTabPage( 4486): Resolute Home load: start, retries left 8
+11-30 22:41:45.863 I/cr_NewTabPage( 4486): Resolute Home load: error 0, committed true, url chrome-native://newtab/, retries left 8

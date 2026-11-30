@@ -1,0 +1,115 @@
+{
+ "before_tap": [
+  {
+   "id": 945181818,
+   "type": "normal",
+   "state": "maximized",
+   "focused": true,
+   "tabs": [
+    null,
+    "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html",
+    "https://www.wikipedia.org/",
+    "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+    "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn",
+    "http://localhost:8765/connect.html"
+   ]
+  }
+ ],
+ "after": [
+  {
+   "id": 945181818,
+   "type": "normal",
+   "state": "maximized",
+   "focused": true,
+   "tabs": [
+    null,
+    "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html",
+    "https://www.wikipedia.org/",
+    "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+    "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn",
+    "http://localhost:8765/connect.html"
+   ]
+  }
+ ],
+ "active_tabs_before": [
+  {
+   "id": 945181825,
+   "windowId": 945181818,
+   "url": "http://localhost:8765/connect.html"
+  }
+ ],
+ "pages_before": [
+  {
+   "id": "8",
+   "listed_url": "http://localhost:8765/connect.html",
+   "real": "http://localhost:8765/connect.html | Resolute wallet test | Resolute wallet test\n\nprovider: yes (isMetaMask=true)\n\nConnect wallet\n\nnot requested"
+  },
+  {
+   "id": "5E832467CCEE494706276AF7C2F25DC6",
+   "listed_url": "",
+   "real": "about:blank |  | "
+  },
+  {
+   "id": "6",
+   "listed_url": "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn",
+   "real": "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn | MetaMask - Chrome Web Store | chrome web store\nSign in\nDiscover\nExtensions\nSwitch to Chrome to install extensions and themes\nInstall Chrome\nMetaMask\nC"
+  },
+  {
+   "id": "5",
+   "listed_url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+   "real": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh | uBlock Origin Lite - Chrome Web Store | chrome web store\nSign in\nDiscover\nExtensions\nSwitch to Chrome to install extensions and themes\nInstall Chrome\nuBlock Ori"
+  },
+  {
+   "id": "4",
+   "listed_url": "https://www.wikipedia.org/",
+   "real": "https://www.wikipedia.org/ | Wikipedia |  Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0"
+  },
+  {
+   "id": "3",
+   "listed_url": "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html",
+   "real": "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html | uBO Lite \u2014 Dashboard | Settings\nFilter lists\nCustom filters\nAbout\nDefault filtering mode\n\nThe default filtering mode will be overridden by per-"
+  },
+  {
+   "id": "2",
+   "listed_url": "chrome://newtab/",
+   "real": "chrome-extension://aaddcaaaojbkjailacplbnladfhcnabm/index.html | New tab | Resolute\n1\n1\nLEVEL 1 \u00b7 EXPLORER\n10 XP 40 to level 2\nQUESTS\n1 of 8 done\nOpen Resolute today\nDone today\n+10 XP\nSearch the "
+  }
+ ],
+ "pages_after": [
+  {
+   "id": "8",
+   "listed_url": "http://localhost:8765/connect.html",
+   "real": "http://localhost:8765/connect.html | Resolute wallet test | Resolute wallet test\n\nprovider: yes (isMetaMask=true)\n\nConnect wallet\n\nresult: error -32002 Request of type 'wallet_requ"
+  },
+  {
+   "id": "5E832467CCEE494706276AF7C2F25DC6",
+   "listed_url": "",
+   "real": "about:blank |  | "
+  },
+  {
+   "id": "6",
+   "listed_url": "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn",
+   "real": "https://chromewebstore.google.com/detail/metamask/nkbihfbeogaeaoehlefnkodbefgpgknn | MetaMask - Chrome Web Store | chrome web store\nSign in\nDiscover\nExtensions\nSwitch to Chrome to install extensions and themes\nInstall Chrome\nMetaMask\nC"
+  },
+  {
+   "id": "5",
+   "listed_url": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh",
+   "real": "https://chromewebstore.google.com/detail/ublock-origin-lite/ddkjiahejlhfcafbddmgiahcphecmpfh | uBlock Origin Lite - Chrome Web Store | chrome web store\nSign in\nDiscover\nExtensions\nSwitch to Chrome to install extensions and themes\nInstall Chrome\nuBlock Ori"
+  },
+  {
+   "id": "4",
+   "listed_url": "https://www.wikipedia.org/",
+   "real": "https://www.wikipedia.org/ | Wikipedia |  Wikipedia\nThe Free Encyclopedia\nEnglish\n7,267,000+ articles\n\u65e5\u672c\u8a9e\n1,528,000+ \u8a18\u4e8b\nDeutsch\n3.168.000+ Artikel\n\u0420\u0443\u0441\u0441\u043a\u0438\u0439\n2\u00a0130\u00a0"
+  },
+  {
+   "id": "3",
+   "listed_url": "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html",
+   "real": "chrome-extension://ddkjiahejlhfcafbddmgiahcphecmpfh/dashboard.html | uBO Lite \u2014 Dashboard | Settings\nFilter lists\nCustom filters\nAbout\nDefault filtering mode\n\nThe default filtering mode will be overridden by per-"
+  },
+  {
+   "id": "2",
+   "listed_url": "chrome://newtab/",
+   "real": "chrome-extension://aaddcaaaojbkjailacplbnladfhcnabm/index.html | New tab | Resolute\n1\n1\nLEVEL 1 \u00b7 EXPLORER\n10 XP 40 to level 2\nQUESTS\n1 of 8 done\nOpen Resolute today\nDone today\n+10 XP\nSearch the "
+  }
+ ]
+}
