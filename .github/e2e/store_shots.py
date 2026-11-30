@@ -149,6 +149,30 @@ time.sleep(20)
 rt.cdp_forward()
 flags_message_gone()
 
+# Promo video (e2e-test.yml input promo_video): the whole walk-through below is screen
+# recorded in parts of up to 170 s (Android's screenrecord limit is 180 s); the clips
+# are cut into the announcement video later. Saved to OUT_DIR/promo/.
+import os  # noqa: E402
+import threading  # noqa: E402
+
+PROMO = os.environ.get("PROMO_VIDEO") == "1"
+_rec = {"stop": False, "n": 0}
+
+
+def _recorder():
+    while not _rec["stop"]:
+        _rec["n"] += 1
+        subprocess.run(["adb", "shell", "screenrecord", "--bit-rate", "12000000",
+                        "--time-limit", "170", f"/sdcard/promo{_rec['n']:02d}.mp4"],
+                       capture_output=True, timeout=200)
+
+
+if PROMO:
+    _rec_thread = threading.Thread(target=_recorder, daemon=True)
+    _rec_thread.start()
+    time.sleep(2)
+    print("promo recording started", flush=True)
+
 # 1. Resolute Home, opened with the toolbar's home button (a chrome:// link from
 # outside the app is not opened: run 45042205048 showed the phone's home screen).
 # Uses the one tab left open (no second Resolute Home tab on the tab screen).
@@ -230,3 +254,37 @@ if tap_id("menu_button"):
     time.sleep(3)
     shot("5-menu")
     back()
+
+
+# Promo-only scenes, then stop the recording and copy the clips off the phone.
+if PROMO:
+    # Resolute Shield: the test address is always on the list, so no real scam site.
+    open_url("http://scam-test.resolute.invalid/", 10)
+    time.sleep(6)
+    tap_text(r"Take me back", tries=2)
+    time.sleep(4)
+    # Quick tips on Resolute Home, stepped through slowly.
+    if tap_id("home_button"):
+        time.sleep(8)
+        home = next((t for t in rt.cdp_targets() if rt.RESOLUTE_HOME in t.get("url", "")
+                     and "index.html" in t.get("url", "")), None)
+        if home is not None:
+            print("tips:", rt.cdp_eval(home, "(async () => { await openTips(true); return 'open'; })()"), flush=True)
+            for _ in range(4):
+                time.sleep(4)
+                rt.cdp_eval(home, "document.getElementById('tip-next').click()")
+            time.sleep(3)
+            # A slow scroll through Resolute Home (level, quests, Picks).
+            for y in (500, 1000, 1500, 0):
+                rt.cdp_eval(home, f"window.scrollTo({{top: {y}, behavior: 'smooth'}})")
+                time.sleep(3)
+    _rec["stop"] = True
+    time.sleep(2)
+    adb("shell", "pkill", "-INT", "screenrecord")
+    time.sleep(5)
+    promo = BASE / "promo"
+    promo.mkdir(exist_ok=True)
+    for i in range(1, _rec["n"] + 1):
+        name = f"promo{i:02d}.mp4"
+        subprocess.run(["adb", "pull", f"/sdcard/{name}", str(promo / name)], capture_output=True, timeout=180)
+    print("promo clips:", sorted(p.name for p in promo.glob("*.mp4")), flush=True)

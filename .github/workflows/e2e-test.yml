@@ -24,6 +24,11 @@ on:
         type: boolean
         required: false
         default: false
+      promo_video:
+        description: "With store_shots: also screen-record the walk-through for promo videos (artifact promo-clips)"
+        type: boolean
+        required: false
+        default: false
 
 permissions:
   contents: write
@@ -71,7 +76,7 @@ jobs:
           profile: ${{ inputs.store_shots && 'pixel_2' || '' }}
           script: |
             python3 .github/e2e/run_tests.py "$RUNNER_TEMP/resolute.apk" "$GITHUB_WORKSPACE/e2e-out" || echo "some tests failed" > "$GITHUB_WORKSPACE/e2e-out/FAILED"
-            if [ "${{ inputs.store_shots }}" = "true" ]; then python3 .github/e2e/store_shots.py "$GITHUB_WORKSPACE/e2e-out" || true; fi
+            if [ "${{ inputs.store_shots }}" = "true" ]; then PROMO_VIDEO=${{ inputs.promo_video && '1' || '0' }} python3 .github/e2e/store_shots.py "$GITHUB_WORKSPACE/e2e-out" || true; fi
 
       - name: Frame the store screenshots
         if: always() && inputs.store_shots
@@ -98,11 +103,20 @@ jobs:
           path: e2e-out
           retention-days: 30
 
+      - name: Upload promo clips
+        if: always() && inputs.promo_video
+        uses: actions/upload-artifact@v4
+        with:
+          name: promo-clips-${{ github.run_id }}
+          path: e2e-out/promo
+          retention-days: 30
+
       - name: Save results to the e2e-results branch
         if: always()
         run: |
           set -e
           [ -d e2e-out ] || exit 0
+          rm -rf e2e-out/promo   # videos are too big for git; they are in the artifact
           dest="$RUNNER_TEMP/results-branch"
           git config --global user.name "resolute-bot"
           git config --global user.email "resolute-bot@users.noreply.github.com"
