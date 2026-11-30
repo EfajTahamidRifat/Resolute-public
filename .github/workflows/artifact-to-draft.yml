@@ -1,0 +1,30 @@
+# Copies a workflow artifact (e.g. promo-clips-<run>) into a DRAFT release, so it can
+# be downloaded through the normal release download (drafts are not public).
+name: Artifact to draft release
+on:
+  workflow_dispatch:
+    inputs:
+      run_id:
+        description: "Run ID that made the artifact"
+        required: true
+      artifact:
+        description: "Artifact name"
+        required: true
+permissions:
+  contents: write
+  actions: read
+jobs:
+  copy:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.run_id }}
+          NAME: ${{ inputs.artifact }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN" =~ ^[0-9]+$ && "$NAME" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "bad input"; exit 1; }
+          gh run download "$RUN" -R "$GITHUB_REPOSITORY" -n "$NAME" -D files
+          ls -lh files
+          gh release create "draft-$NAME" files/* -R "$GITHUB_REPOSITORY" --draft \
+            --title "$NAME" --notes "Copied from run $RUN (draft, not public)."
