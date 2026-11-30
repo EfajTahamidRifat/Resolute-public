@@ -1,0 +1,31 @@
+Resolute Browser
+Copyright (c) 2026 Dewan Efaj Tahamid Rifat (The Code Bros). All rights reserved.
+
+PROPRIETARY SOFTWARE. ALL RIGHTS RESERVED.
+
+This repository is publicly visible so that its builds can run, but it is not
+open source. Except for the third-party parts listed in NOTICE (which stay
+under their own licences), no permission is granted to use, copy, modify,
+merge, publish, distribute, sublicense, sell, rebrand, or create derivative
+works from any part of this repository, including its code, patches, build
+scripts, configuration, designs, and documentation, without prior written
+permission from the copyright holder.
+
+Viewing the files on GitHub, and forking within GitHub as permitted by GitHub's
+Terms of Service, does not grant any further rights.
+
+"Resolute", "Resolute Browser", and the Resolute logos are trademarks of the
+copyright holder and may not be used without written permission.
+
+Earlier versions of this repository published before 2026-11-14 were made
+available under the Apache License 2.0. That licence continues to apply only to
+copies of those earlier versions obtained under it; it does not apply to any
+later changes.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY, FITNESS
+FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE COPYRIGHT
+HOLDER BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER LIABILITY ARISING FROM, OUT OF
+OR IN CONNECTION WITH THE SOFTWARE OR ITS USE.
+
+Licensing and partnership enquiries: https://thecodebros.xyz

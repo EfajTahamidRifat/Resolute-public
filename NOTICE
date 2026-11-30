@@ -1,0 +1,32 @@
+Resolute Browser
+Copyright (c) 2026 Dewan Efaj Tahamid Rifat (The Code Bros). All rights reserved.
+See LICENSE.
+
+Third-party software
+====================
+
+Resolute Browser is built on the Chromium open source project, which is not
+covered by Resolute's LICENSE and stays under its own licences:
+
+- Chromium: Copyright The Chromium Authors. BSD 3-Clause licence
+  (https://chromium.googlesource.com/chromium/src/+/main/LICENSE).
+  Chromium includes many other open source components under their own
+  licences; the full list ships inside the app at chrome://credits.
+
+The files in chromium/patches/ change Chromium source files. The changed
+Chromium code remains under Chromium's licence; Resolute's own additions are
+covered by Resolute's LICENSE.
+
+- Space Grotesk font (used by Resolute Home): Copyright 2020 The Space Grotesk
+  Project Authors. SIL Open Font License 1.1 (chromium/resolute_home/fonts/OFL.txt).
+
+- MetaMask eth-phishing-detect list (used by Resolute Shield, downloaded and
+  bundled as data, not code): https://github.com/MetaMask/eth-phishing-detect,
+  Copyright 2018 kumavis and contributors, DBAD Public License 1.2. Thank you to
+  MetaMask and everyone who reports scam sites to it.
+
+If code from Kiwi Browser (BSD 3-Clause) or Mises Browser (MPL 2.0) is reused,
+its notice is added here, and MPL 2.0 files stay under MPL 2.0.
+
+Extensions installed by users from the Chrome Web Store (for example MetaMask)
+are not part of Resolute and belong to their own developers.

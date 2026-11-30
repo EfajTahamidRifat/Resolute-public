@@ -1,0 +1,424 @@
+{
+  "schema": 1,
+  "version": 2,
+  "updated": "2026-11-12",
+  "notice": {
+    "enabled": true,
+    "title": "The Resolute team will never DM you first",
+    "body": "Official accounts: X @et_rifat, Facebook /dewanefajtahamid. Never share your seed phrase or private key with anyone, including people claiming to be Resolute support.",
+    "show_on": [
+      "explore",
+      "settings"
+    ]
+  },
+  "official": {
+    "built_by": "Efaj Tahamid Rifat",
+    "show_on": [
+      "about",
+      "newtab_footer",
+      "explore_footer"
+    ],
+    "hire": {
+      "label": "Hire The Code Bros: custom browsers, Web3 apps & bots",
+      "url": "https://thecodebros.xyz",
+      "enabled": true
+    },
+    "links": [
+      {
+        "id": "x",
+        "name": "X",
+        "handle": "@et_rifat",
+        "url": "https://x.com/et_rifat",
+        "enabled": true
+      },
+      {
+        "id": "github",
+        "name": "GitHub",
+        "handle": "EfajTahamidRifat",
+        "url": "https://github.com/EfajTahamidRifat/Resolute-public",
+        "enabled": true
+      },
+      {
+        "id": "website",
+        "name": "Website",
+        "handle": "efajtahamid.monster",
+        "url": "https://efajtahamid.monster",
+        "enabled": true
+      },
+      {
+        "id": "agency",
+        "name": "The Code Bros",
+        "handle": "thecodebros.xyz",
+        "url": "https://thecodebros.xyz",
+        "enabled": true
+      },
+      {
+        "id": "facebook",
+        "name": "Facebook",
+        "handle": "dewanefajtahamid",
+        "url": "https://www.facebook.com/dewanefajtahamid",
+        "enabled": true
+      },
+      {
+        "id": "telegram",
+        "name": "Telegram",
+        "handle": "SET_ME",
+        "url": "SET_TELEGRAM_URL",
+        "enabled": false
+      }
+    ]
+  },
+  "labels": {
+    "section_title": "Resolute Picks",
+    "see_all": "See all",
+    "badge": "Pick"
+  },
+  "disclosure": "Partner links. Resolute may earn a commission at no extra cost to you.",
+  "groups": [
+    {
+      "id": "ours",
+      "title": "From the Resolute team",
+      "risk_warning": null,
+      "disclosure": "Made by Resolute's founder. No referral commission; shown because we built them."
+    },
+    {
+      "id": "trade",
+      "title": "Trade",
+      "risk_warning": "Trading memecoins, perps and leveraged products is high-risk. Only use money you can afford to lose."
+    },
+    {
+      "id": "cards",
+      "title": "Cards & Payments",
+      "risk_warning": null
+    },
+    {
+      "id": "tools",
+      "title": "Tools",
+      "risk_warning": null
+    }
+  ],
+  "partners": [
+    {
+      "id": "neptuv",
+      "name": "Neptuv",
+      "group": "ours",
+      "description": "Trust scores for AI agents (ERC-8004): check an agent before you pay it or share data",
+      "url": "https://neptuv.xyz",
+      "newtab_tile": true,
+      "socials": {
+        "x": "https://x.com/Neptuv_xyz"
+      },
+      "risk": "low",
+      "enabled": true,
+      "own": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": true,
+        "user_benefit": null,
+        "domains": [],
+        "signup_paths": [],
+        "ref_params": []
+      },
+      "icon": "icons/neptuv.png"
+    },
+    {
+      "id": "thecodebros",
+      "name": "The Code Bros",
+      "group": "ours",
+      "description": "Software, AI and automation agency: custom browsers, Web3 apps, bots",
+      "url": "https://thecodebros.xyz/?utm_source=resolute&utm_medium=app&utm_campaign=picks",
+      "newtab_tile": true,
+      "risk": "low",
+      "enabled": true,
+      "own": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": true,
+        "user_benefit": null,
+        "domains": [],
+        "signup_paths": [],
+        "ref_params": []
+      },
+      "icon": "icons/thecodebros.png"
+    },
+    {
+      "id": "gmgn",
+      "name": "GMGN",
+      "group": "trade",
+      "description": "Solana memecoin trading terminal",
+      "url": "https://gmgn.ai/r/Resolute",
+      "risk": "high",
+      "newtab_tile": true,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "gmgn.ai"
+        ],
+        "signup_paths": [
+          "/signup",
+          "/register",
+          "/login"
+        ],
+        "ref_params": [
+          "ref",
+          "r"
+        ]
+      },
+      "icon": "icons/gmgn.png"
+    },
+    {
+      "id": "asterdex",
+      "name": "Aster",
+      "group": "trade",
+      "description": "Perpetuals DEX",
+      "url": "https://www.asterdex.com/en/referral/f4970f",
+      "risk": "high",
+      "newtab_tile": true,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "asterdex.com"
+        ],
+        "signup_paths": [
+          "/register",
+          "/signup"
+        ],
+        "ref_params": [
+          "ref",
+          "referral"
+        ]
+      },
+      "icon": "icons/asterdex.png"
+    },
+    {
+      "id": "universalx",
+      "name": "UniversalX",
+      "group": "trade",
+      "description": "Cross-chain trading app",
+      "url": "https://universalx.app?inviteCode=X77ZQX",
+      "risk": "high",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "universalx.app"
+        ],
+        "signup_paths": [
+          "/",
+          "/signup"
+        ],
+        "ref_params": [
+          "inviteCode"
+        ]
+      },
+      "icon": "icons/universalx.png",
+      "icon_site": "https://universalx.app/"
+    },
+    {
+      "id": "arcus",
+      "name": "Arcus",
+      "group": "trade",
+      "description": "Spot and futures exchange",
+      "url": "https://app.arcus.xyz/ref/RESOLUTE",
+      "risk": "high",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "arcus.xyz"
+        ],
+        "signup_paths": [
+          "/signup",
+          "/register"
+        ],
+        "ref_params": [
+          "ref"
+        ]
+      },
+      "icon": "icons/arcus.png"
+    },
+    {
+      "id": "binance",
+      "name": "Binance",
+      "group": "trade",
+      "description": "Centralized exchange (KYC required, not available in all countries)",
+      "url": "https://account.binance.com/register?ref=887005809&registerChannel=user_center",
+      "risk": "medium",
+      "newtab_tile": true,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "binance.com"
+        ],
+        "signup_paths": [
+          "/register",
+          "/en/register"
+        ],
+        "ref_params": [
+          "ref"
+        ]
+      },
+      "icon": null,
+      "icon_site": "https://www.binance.com/"
+    },
+    {
+      "id": "longbow",
+      "name": "Longbow",
+      "group": "tools",
+      "description": "DeFi app",
+      "url": "https://longbow.finance?ref=ZZGXH4P",
+      "risk": "medium",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "longbow.finance"
+        ],
+        "signup_paths": [
+          "/"
+        ],
+        "ref_params": [
+          "ref"
+        ]
+      },
+      "icon": "icons/longbow.png"
+    },
+    {
+      "id": "ezmanager",
+      "name": "EZ Manager",
+      "group": "tools",
+      "description": "DeFi portfolio manager",
+      "url": "https://ezmanager.finance/r/0x0357515b07b9581e04d0d890126f44bd2cf4970f",
+      "risk": "medium",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "ezmanager.finance"
+        ],
+        "signup_paths": [
+          "/"
+        ],
+        "ref_params": [
+          "r",
+          "ref"
+        ]
+      },
+      "icon": "icons/ezmanager.png"
+    },
+    {
+      "id": "redotpay",
+      "name": "RedotPay",
+      "group": "cards",
+      "description": "Spend crypto with a card (KYC required)",
+      "url": "https://url.hk/i/en/z9rfj",
+      "risk": "low",
+      "newtab_tile": true,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "redotpay.com"
+        ],
+        "signup_paths": [
+          "/register",
+          "/signup"
+        ],
+        "ref_params": [
+          "referralCode",
+          "ref"
+        ]
+      },
+      "icon": "icons/redotpay.png"
+    },
+    {
+      "id": "nsave",
+      "name": "nsave",
+      "group": "cards",
+      "description": "USD account abroad, international payments (KYC required)",
+      "url": "https://web.nsave.com/invite/rashed_dewan5",
+      "risk": "low",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "nsave.com"
+        ],
+        "signup_paths": [
+          "/signup",
+          "/invite"
+        ],
+        "ref_params": [
+          "invite",
+          "ref"
+        ]
+      },
+      "icon": "icons/nsave.png"
+    },
+    {
+      "id": "hostinger",
+      "name": "Hostinger",
+      "group": "tools",
+      "description": "VPS hosting for running nodes (testnets, airdrop nodes, validators)",
+      "url": "https://www.hostinger.com?REFERRALCODE=IOGEFAJTAFIJ",
+      "risk": "low",
+      "newtab_tile": false,
+      "enabled": true,
+      "referral_prompt": {
+        "enabled": false,
+        "terms_checked": false,
+        "user_benefit": null,
+        "domains": [
+          "hostinger.com"
+        ],
+        "signup_paths": [
+          "/register",
+          "/cart"
+        ],
+        "ref_params": [
+          "REFERRALCODE"
+        ]
+      },
+      "icon": "icons/hostinger.png"
+    }
+  ],
+  "signature": "SIGN_BEFORE_PUBLISHING",
+  "referral_prompt": {
+    "enabled": true,
+    "only_on_signup_pages": true,
+    "never_override_existing_referral": true,
+    "max_prompts_per_site": 1,
+    "user_can_disable_in_settings": true,
+    "title": "Signing up for {name}?",
+    "body": "Use Resolute's referral link to support Resolute. Resolute earns a commission; you pay nothing extra.",
+    "accept": "Use Resolute link",
+    "decline": "No thanks",
+    "never_ask": "Don't ask again for any site"
+  }
+}

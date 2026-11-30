@@ -1,0 +1,228 @@
+# Builds Resolute on Chromium (with Chrome Web Store extension support) on free
+# GitHub runners. A full build takes longer than one job may run (6 h), so it runs
+# as up to 8 chained stages; each saves its progress (locked with STATE_KEY) for the next.
+#
+# Resolute's code is in the private repo EfajTahamidRifat/resolute-browser. This
+# public repo only holds the build robot. A build starts when build/source.txt here
+# changes (the private repo writes its commit there when chromium/ changes), or
+# manually from the Actions tab.
+name: Build Chromium APK
+
+on:
+  workflow_dispatch:
+    inputs:
+      source_sha:
+        description: "Private source commit to build (empty = the one in build/source.txt)"
+        required: false
+        default: ""
+      resume_run_id:
+        description: "Continue from the saved progress of this earlier run ID (leave empty to start fresh)"
+        required: false
+        default: ""
+      resume_repo:
+        description: "Repo of that earlier run, if not this one (e.g. EfajTahamidRifat/resolute-browser)"
+        required: false
+        default: ""
+      cpu:
+        description: "arm64 = phones (release). x64 = x86_64 build for the GitHub Android emulator (testing)"
+        required: false
+        default: arm64
+        type: choice
+        options: [arm64, x64]
+      version:
+        description: "Chromium version to build instead of chromium/VERSION (optional; for fast test rebuilds on an older saved build)"
+        required: false
+        default: ""
+  push:
+    branches: [main]
+    paths:
+      - "build/source.txt"
+      - ".github/actions/chromium-stage/**"
+      - ".github/workflows/chromium.yml"
+
+permissions:
+  contents: read
+  actions: read
+
+# One build per CPU at a time; the arm64 and x64 builds don't cancel each other.
+concurrency:
+  group: chromium-build-${{ inputs.cpu || 'arm64' }}
+  cancel-in-progress: true
+
+jobs:
+  source:
+    runs-on: ubuntu-latest
+    outputs:
+      sha: ${{ steps.pick.outputs.sha }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: pick
+        env:
+          IN: ${{ inputs.source_sha }}
+        run: |
+          sha="${IN:-$(head -n1 build/source.txt | tr -d '[:space:]')}"
+          [[ "$sha" =~ ^[0-9a-f]{40}$ ]] || { echo "::error::No valid source commit"; exit 1; }
+          echo "sha=$sha" >> "$GITHUB_OUTPUT"
+          echo "Source commit: ${sha:0:12}" >> "$GITHUB_STEP_SUMMARY"
+
+  stage1:
+    needs: source
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: ${{ inputs.resume_run_id != '' && 'true' || 'false' }}
+          resume_run_id: ${{ inputs.resume_run_id }}
+          resume_repo: ${{ inputs.resume_repo }}
+
+  stage2:
+    needs: [source, stage1]
+    if: ${{ !cancelled() && needs.stage1.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage3:
+    needs: [source, stage2]
+    if: ${{ !cancelled() && needs.stage2.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage4:
+    needs: [source, stage3]
+    if: ${{ !cancelled() && needs.stage3.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage5:
+    needs: [source, stage4]
+    if: ${{ !cancelled() && needs.stage4.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage6:
+    needs: [source, stage5]
+    if: ${{ !cancelled() && needs.stage5.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage7:
+    needs: [source, stage6]
+    if: ${{ !cancelled() && needs.stage6.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  stage8:
+    needs: [source, stage7]
+    if: ${{ !cancelled() && needs.stage7.outputs.done == 'false' }}
+    runs-on: ubuntu-24.04
+    timeout-minutes: 355
+    outputs:
+      done: ${{ steps.stage.outputs.done }}
+    steps:
+      - uses: actions/checkout@v4
+      - id: stage
+        uses: ./.github/actions/chromium-stage
+        with:
+          source_token: ${{ secrets.SOURCE_TOKEN }}
+          source_sha: ${{ needs.source.outputs.sha }}
+          state_key: ${{ secrets.STATE_KEY }}
+          cpu: ${{ inputs.cpu || 'arm64' }}
+          version: ${{ inputs.version }}
+          resume: "true"
+
+  not-finished:
+    needs: stage8
+    if: ${{ !cancelled() && needs.stage8.outputs.done == 'false' }}
+    runs-on: ubuntu-latest
+    steps:
+      - run: |
+          echo "::error::Build did not finish in 8 stages."
+          exit 1
