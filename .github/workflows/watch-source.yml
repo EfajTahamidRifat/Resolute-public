@@ -1,0 +1,57 @@
+# Starts a build when Resolute's private source changes. Every 3 hours it compares the
+# private repo's main with build/source.txt; if chromium/ changed, it records the new
+# commit and starts "Build Chromium APK", continuing from the last finished arm64 build
+# so only what changed is rebuilt. SOURCE_TOKEN only needs read access.
+name: Watch private source
+on:
+  schedule:
+    - cron: "17 */3 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+  actions: write
+concurrency:
+  group: watch-source
+  cancel-in-progress: false
+jobs:
+  watch:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - env:
+          TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          url="https://x-access-token:${TOKEN}@github.com/EfajTahamidRifat/resolute-browser.git"
+          head=$(git ls-remote "$url" refs/heads/main | cut -f1)
+          last=$(head -n1 build/source.txt | tr -d '[:space:]')
+          [[ "$head" =~ ^[0-9a-f]{40}$ ]] || { echo "can't read the private repo"; exit 1; }
+          if [ "$head" = "$last" ]; then echo "No change (${head:0:12})."; exit 0; fi
+          running=$(gh run list -R "$GITHUB_REPOSITORY" --workflow chromium.yml -L 20 --json status \
+                    --jq '[.[] | select(.status != "completed")] | length')
+          if [ "$running" != "0" ]; then echo "A build is running; will check again later."; exit 0; fi
+          d="$RUNNER_TEMP/src"; git init -q "$d"
+          git -C "$d" fetch -q --filter=blob:none "$url" "$head" "$last"
+          build=yes
+          git -C "$d" diff --quiet "$last" "$head" -- chromium/ && build=no
+          echo "$head" > build/source.txt
+          git config user.name "resolute-bot"
+          git config user.email "resolute-bot@users.noreply.github.com"
+          git add build/source.txt
+          git commit -q -m "Source ${head:0:12}"
+          git push -q
+          if [ "$build" = no ]; then echo "Source changed outside chromium/; no build needed."; exit 0; fi
+          # Continue from the newest finished arm64 build (its locked progress is kept 14 days).
+          args=(-f source_sha="$head" -f cpu=arm64)
+          resume=""
+          for id in $(gh run list -R "$GITHUB_REPOSITORY" --workflow chromium.yml -L 30 \
+                        --json databaseId,conclusion --jq '.[] | select(.conclusion=="success") | .databaseId'); do
+            if gh api "repos/$GITHUB_REPOSITORY/actions/runs/$id/artifacts" \
+                 --jq '.artifacts[] | select(.name=="chromium-state-arm64" and (.expired|not)) | .id' | grep -q .; then
+              resume=$id; break
+            fi
+          done
+          [ -n "$resume" ] && args+=(-f resume_run_id="$resume")
+          gh workflow run chromium.yml -R "$GITHUB_REPOSITORY" --ref main "${args[@]}"
+          echo "Started a build of ${head:0:12} ${resume:+(continuing from run $resume)}" | tee -a "$GITHUB_STEP_SUMMARY"
