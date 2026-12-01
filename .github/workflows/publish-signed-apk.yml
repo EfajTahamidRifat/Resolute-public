@@ -1,0 +1,55 @@
+# Publishes the signed direct-download APK made by "Sign Play release" in the private
+# repo (artifact resolute-public-apk) as a public release here. Uses SOURCE_TOKEN only
+# to read that artifact; the release is created with this repo's own token.
+name: Publish signed APK
+on:
+  workflow_dispatch:
+    inputs:
+      sign_run_id:
+        description: "Sign Play release run ID (in EfajTahamidRifat/resolute-browser)"
+        required: true
+      tag:
+        description: "Release tag, e.g. v159.0.8154.33-896"
+        required: true
+      notes:
+        description: "What's new"
+        required: false
+        default: "Improvements and fixes."
+permissions:
+  contents: write
+jobs:
+  publish:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          SRC_TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          GH_TOKEN: ${{ github.token }}
+          RUN: ${{ inputs.sign_run_id }}
+          TAG: ${{ inputs.tag }}
+          NOTES: ${{ inputs.notes }}
+        run: |
+          set -euo pipefail
+          [[ "$RUN" =~ ^[0-9]+$ && "$TAG" =~ ^[A-Za-z0-9._-]+$ ]] || { echo "bad input"; exit 1; }
+          GH_TOKEN="$SRC_TOKEN" gh run download "$RUN" -R EfajTahamidRifat/resolute-browser -n resolute-public-apk -D apk
+          ls -lh apk
+          name=$(cat apk/version.txt); sha=$(cat apk/sha256.txt)
+          f=$(ls apk/*.apk); [ "$(sha256sum "$f" | cut -d' ' -f1)" = "$sha" ] || { echo "checksum mismatch"; exit 1; }
+          cat > notes.md <<NOTES
+          **Resolute ${name}** for Android phones (64-bit ARM, which is almost every phone from the last few years).
+
+          ### Install
+          1. Download **$(basename "$f")** below on your Android phone.
+          2. Open it. When Android asks, allow your browser or file manager to install apps.
+          3. Tap **Install**.
+
+          ### Good to know
+          - Signed with the Resolute key: Android only accepts updates made by Resolute.
+          - Can't update a Google Play install of Resolute, or the other way round.
+          - Only download Resolute from this page.
+          - SHA-256: \`${sha}\`
+
+          ### What's new
+          ${NOTES}
+          NOTES
+          gh release create "$TAG" "$f" -R "$GITHUB_REPOSITORY" --title "Resolute ${name}" --notes-file notes.md --latest
+          echo "Published $TAG" >> "$GITHUB_STEP_SUMMARY"
