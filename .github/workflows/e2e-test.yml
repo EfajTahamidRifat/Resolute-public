@@ -118,8 +118,8 @@ jobs:
           [ -d e2e-out ] || exit 0
           rm -rf e2e-out/promo   # videos are too big for git; they are in the artifact
           dest="$RUNNER_TEMP/results-branch"
-          git config --global user.name "resolute-bot"
-          git config --global user.email "resolute-bot@users.noreply.github.com"
+          git config --global user.name "Efaj Tahamid"
+          git config --global user.email "163625968+EfajTahamidRifat@users.noreply.github.com"
           if git ls-remote --exit-code --heads origin e2e-results >/dev/null 2>&1; then
             git clone -q --depth 1 --branch e2e-results "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}" "$dest"
           else

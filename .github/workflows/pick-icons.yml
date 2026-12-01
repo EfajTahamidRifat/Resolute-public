@@ -32,8 +32,8 @@ jobs:
       - run: python config/scripts/fetch_icons.py
       - name: Commit changed icons
         run: |
-          git config user.name "resolute-bot"
-          git config user.email "resolute-bot@users.noreply.github.com"
+          git config user.name "Efaj Tahamid"
+          git config user.email "163625968+EfajTahamidRifat@users.noreply.github.com"
           git add config/icons config/partners.json
           if git diff --cached --quiet; then
             echo "Icons unchanged"
