@@ -1,0 +1,274 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Resolute: the Android browser with Chrome extensions and scam protection</title>
+<meta name="description" content="Resolute is a free Chromium browser for Android. Run Chrome Web Store extensions on your phone, block 120,000+ known scam and phishing sites on-device, organise tabs in Workspaces. By The Code Bros.">
+<meta name="keywords" content="Android browser, Chrome extensions on Android, Chromium browser, Web3 browser, MetaMask mobile, anti-phishing browser, uBlock Origin Android">
+<meta name="theme-color" content="#0b0b0e">
+<meta property="og:type" content="website">
+<meta property="og:title" content="Resolute: Chrome extensions on Android, scam sites blocked">
+<meta property="og:description" content="A free Chromium browser for Android with Chrome Web Store extensions, Resolute Shield and Workspaces. Built solo by The Code Bros.">
+<meta property="og:image" content="https://efajtahamidrifat.github.io/Resolute-public/assets/og.png">
+<meta property="og:url" content="https://efajtahamidrifat.github.io/Resolute-public/">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="twitter:creator" content="@et_rifat">
+<link rel="icon" href="assets/icon-192.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter+Tight:wght@600;700;800&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"SoftwareApplication","name":"Resolute Browser","operatingSystem":"Android","applicationCategory":"BrowserApplication","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"author":{"@type":"Organization","name":"The Code Bros"},"downloadUrl":"https://github.com/EfajTahamidRifat/Resolute-public/releases/latest"}
+</script>
+<style>
+:root{--bg:#0b0b0e;--bg2:#121216;--card:#15151a;--line:#26262e;--ink:#f4f4f6;--sub:#a3a3b0;--red:#e10600;--red2:#ff3b30;--soft:#2a0f0e;--pink:#ff8a80}
+*{box-sizing:border-box;min-width:0}
+html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Inter,system-ui,sans-serif;overflow-x:clip}
+a{color:inherit}
+img{max-width:100%;display:block}
+.wrap{max-width:1180px;margin:0 auto;padding-left:max(5vw,18px);padding-right:max(5vw,18px)}
+h1,h2,h3{font-family:'Inter Tight',Inter,sans-serif;letter-spacing:-.025em;margin:0}
+nav{position:sticky;top:0;z-index:10;background:rgba(11,11,14,.78);backdrop-filter:blur(14px);border-bottom:1px solid rgba(255,255,255,.06)}
+nav .wrap{display:flex;align-items:center;justify-content:space-between;height:64px;gap:16px}
+.brand{display:flex;align-items:center;gap:10px;font:700 19px/1 'Inter Tight',sans-serif;text-decoration:none}
+.brand img{width:30px;height:30px;object-fit:contain}
+.links{display:flex;gap:26px;align-items:center;font-size:15px;color:var(--sub)}
+.links a{text-decoration:none}.links a:hover{color:var(--ink)}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:10px;min-height:52px;padding:0 24px;border-radius:16px;font-weight:600;text-decoration:none;font-size:16px;transition:transform .15s,background .15s,border-color .15s}
+.btn:hover{transform:translateY(-1px)}
+.btn.p{background:var(--red);color:#fff;box-shadow:0 10px 40px -12px rgba(225,6,0,.7)}
+.btn.p:hover{background:#c40500}
+.btn.s{border:1px solid var(--line);background:var(--bg2)}
+.btn.s:hover{border-color:#44444f}
+.btn.sm{min-height:40px;padding:0 16px;font-size:14px;border-radius:12px}
+.btn svg{width:20px;height:20px}
+.hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,110px) 0 clamp(40px,6vw,80px)}
+.hero::before{content:"";position:absolute;right:-10%;top:-25%;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(225,6,0,.35),transparent 65%);pointer-events:none}
+.hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
+.pill{display:inline-flex;align-items:center;gap:8px;padding:7px 14px;border-radius:999px;border:1px solid rgba(255,138,128,.3);background:rgba(225,6,0,.08);color:var(--pink);font-size:14px;font-weight:500;margin-bottom:22px}
+.pill i{width:8px;height:8px;border-radius:50%;background:var(--red2);box-shadow:0 0 10px var(--red2)}
+.hero h1{font-size:clamp(40px,4.9vw,64px);line-height:1.02;font-weight:800;margin-bottom:22px}
+.hero h1 span{color:var(--red2)}
+.hero p.lead{font-size:clamp(18px,1.6vw,21px);color:var(--sub);max-width:34em;margin:0 0 32px}
+.cta{display:flex;flex-wrap:wrap;gap:12px;margin-bottom:22px}
+.meta{display:flex;flex-wrap:wrap;gap:8px 22px;color:var(--sub);font-size:14px}
+.meta b{color:var(--ink);font-weight:600}
+.phone{justify-self:center;width:min(360px,80vw);border-radius:28px;overflow:hidden;box-shadow:0 40px 120px -30px rgba(225,6,0,.5),0 0 0 1px rgba(255,255,255,.08)}
+.phone img{width:100%}
+section{padding:clamp(56px,8vw,110px) 0}
+.head{max-width:720px;margin-bottom:clamp(32px,5vw,56px)}
+.head .k{color:var(--pink);font-weight:600;font-size:15px;margin-bottom:10px}
+.head h2{font-size:clamp(32px,4.2vw,50px);line-height:1.08;font-weight:800;margin-bottom:14px}
+.head p{color:var(--sub);margin:0;font-size:18px}
+.feat{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:clamp(28px,5vw,80px);align-items:center;padding:clamp(28px,4vw,48px) 0;border-top:1px solid var(--line)}
+.feat:nth-child(even) .shot{order:-1}
+.feat h3{font-size:clamp(26px,3vw,36px);line-height:1.12;margin-bottom:14px}
+.feat p{color:var(--sub);margin:0 0 18px}
+.feat ul{list-style:none;padding:0;margin:0;display:grid;gap:10px}
+.feat li{position:relative;padding-left:30px;color:#d6d6de}
+.feat li::before{content:"";position:absolute;left:0;top:.5em;width:16px;height:10px;border-left:2.5px solid var(--red2);border-bottom:2.5px solid var(--red2);transform:rotate(-45deg) translateY(-3px)}
+.shot{justify-self:center;width:min(320px,76vw);border-radius:24px;overflow:hidden;box-shadow:0 30px 90px -30px rgba(225,6,0,.35),0 0 0 1px rgba(255,255,255,.07)}
+.shot img{width:100%}
+.tag{display:inline-block;font-size:13px;font-weight:600;color:var(--pink);background:var(--soft);border:1px solid #4a1c18;padding:5px 10px;border-radius:999px;margin-bottom:14px}
+.grid3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:22px;padding:26px}
+.card .n{width:42px;height:42px;border-radius:50%;background:var(--soft);color:var(--pink);display:grid;place-items:center;font:800 18px/1 'Inter Tight',sans-serif;margin-bottom:16px}
+.card h3{font-size:20px;margin-bottom:8px}
+.card p{color:var(--sub);margin:0;font-size:16px}
+.card code{font-size:14px;background:#0e0e12;border:1px solid var(--line);padding:2px 6px;border-radius:6px;overflow-wrap:anywhere}
+.dl{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1fr);gap:16px}
+.dl .card{display:flex;flex-direction:column;gap:14px;padding:30px}
+.dl .card h3{font-size:24px}
+.dl .card .btn{margin-top:auto;align-self:flex-start}
+.dl .card.main{background:linear-gradient(150deg,#2a0907,#15151a 60%);border-color:#4a1c18}
+.small{font-size:14px;color:var(--sub)}
+.safe{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:16px}
+.safe .card{padding:22px}
+.safe h3{font-size:18px;margin-bottom:6px}
+details{border-top:1px solid var(--line);padding:18px 0}
+details:last-child{border-bottom:1px solid var(--line)}
+summary{cursor:pointer;font:600 18px/1.4 'Inter Tight',Inter,sans-serif;list-style:none;display:flex;justify-content:space-between;gap:16px}
+summary::after{content:"+";color:var(--pink);font-size:24px;line-height:1}
+details[open] summary::after{content:"\2212"}
+details p{color:var(--sub);margin:12px 0 0}
+.band{background:linear-gradient(180deg,var(--bg),#120606);border-top:1px solid var(--line)}
+.final{text-align:center}
+.final h2{font-size:clamp(34px,5vw,58px);font-weight:800;line-height:1.05;margin-bottom:16px}
+.final p{color:var(--sub);margin:0 auto 28px;max-width:34em}
+.final .cta{justify-content:center}
+footer{border-top:1px solid var(--line);padding:32px 0 calc(32px + env(safe-area-inset-bottom));color:var(--sub);font-size:14px}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:12px}
+footer a{text-decoration:none}footer a:hover{color:var(--ink)}
+@media(max-width:900px){.links .hide{display:none}.hero .wrap{grid-template-columns:minmax(0,1fr)}.phone{width:min(320px,82vw)}.feat{grid-template-columns:minmax(0,1fr)}.feat:nth-child(even) .shot{order:0}.grid3,.safe{grid-template-columns:minmax(0,1fr)}.dl{grid-template-columns:minmax(0,1fr)}}
+@media(max-width:520px){.cta .btn{width:100%}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}.btn{transition:none}}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="wrap">
+    <a class="brand" href="#"><img src="assets/logo.png" alt="">Resolute</a>
+    <div class="links">
+      <a class="hide" href="#features">Features</a>
+      <a class="hide" href="#install">Install</a>
+      <a class="hide" href="#faq">FAQ</a>
+      <a class="btn p sm" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">Download</a>
+    </div>
+  </div>
+</nav>
+
+<header class="hero">
+  <div class="wrap">
+    <div>
+      <div class="pill"><i></i>Free for Android · Built on Chromium</div>
+      <h1>Our phones became our computers. <span>Our browsers didn't.</span></h1>
+      <p class="lead">Resolute is a browser for Android that runs real Chrome extensions, stops known scam sites before they open, and keeps your tabs organised. Built solo by The Code Bros.</p>
+      <div class="cta">
+        <a class="btn p" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4v11M7 10l5 5 5-5M5 20h14"/></svg>Download APK</a>
+        <a class="btn s" href="#play">
+          <svg viewBox="0 0 24 24" fill="currentColor"><path d="M4 3.5v17a.5.5 0 0 0 .8.4L18.5 12.9a1 1 0 0 0 0-1.8L4.8 3.1a.5.5 0 0 0-.8.4z"/></svg>Google Play early access</a>
+      </div>
+      <div class="meta"><span><b>Free</b>, no sign-up</span><span><b>Android</b> 64-bit phones</span><span>Security updates <b>every month</b></span></div>
+    </div>
+    <div class="phone"><img src="assets/1-home.webp" alt="Resolute Home on an Android phone" width="360" height="640"></div>
+  </div>
+</header>
+
+<section id="features">
+  <div class="wrap">
+    <div class="head">
+      <div class="k">What's inside</div>
+      <h2>Everything a phone browser should have had already.</h2>
+      <p>Resolute uses Chromium, the engine behind Google Chrome, so websites just work. Then it adds what mobile browsers were missing.</p>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="tag">Extensions</span>
+        <h3>Real Chrome extensions, on your phone.</h3>
+        <p>Install extensions straight from the Chrome Web Store: ad blockers, productivity tools, wallets. The tools you rely on at your desk now work on mobile.</p>
+        <ul><li>uBlock Origin, MetaMask and thousands more</li><li>Turn an extension on or off for each site</li><li>Pin your favourites to the toolbar</li></ul>
+      </div>
+      <div class="shot"><img src="assets/3-extensions.webp" alt="Extensions menu in Resolute" loading="lazy" width="300" height="533"></div>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="tag">Resolute Shield</span>
+        <h3>Scam sites stopped before they open.</h3>
+        <p>Every site is checked against more than 120,000 known scam and phishing sites, including look-alike addresses with a single letter changed. If it's a match, you see a warning instead of the page.</p>
+        <ul><li>Checks happen on your phone. Nothing you visit is sent anywhere</li><li>The list updates by itself</li><li>One tap takes you back to safety</li></ul>
+      </div>
+      <div class="shot"><img src="assets/shield.webp" alt="Resolute Shield warning screen" loading="lazy" width="300" height="626"></div>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="tag">Workspaces</span>
+        <h3>Your tabs, finally organised.</h3>
+        <p>Keep work, research and personal tabs apart, and switch between them in one tap. No more endless tab strip.</p>
+        <ul><li>Group tabs by purpose</li><li>Add the page you're on to a workspace from the menu</li></ul>
+      </div>
+      <div class="shot"><img src="assets/4-workspaces.webp" alt="Workspaces in the tab view" loading="lazy" width="300" height="533"></div>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="tag">For Web3</span>
+        <h3>Your wallet, one tap away.</h3>
+        <p>Install the wallet you trust, like MetaMask, Phantom or Rabby, and it sits right in the toolbar. Connect, sign and approve without leaving the page.</p>
+        <ul><li>Works with the wallet you choose</li><li>Your keys stay in your wallet, never with Resolute</li></ul>
+      </div>
+      <div class="shot"><img src="assets/2-wallet.webp" alt="Wallet button on a Web3 site" loading="lazy" width="300" height="533"></div>
+    </div>
+
+    <div class="feat">
+      <div>
+        <span class="tag">Resolute Home</span>
+        <h3>A start page that makes browsing fun.</h3>
+        <p>Every new tab opens Resolute Home: your shortcuts, plus levels and small quests that help you discover what the browser can do.</p>
+        <ul><li>Levels, XP and daily quests</li><li>Quick tips for new users</li><li>Make Resolute your default browser in one tap</li></ul>
+      </div>
+      <div class="shot"><img src="assets/5-menu.webp" alt="Resolute menu" loading="lazy" width="300" height="533"></div>
+    </div>
+  </div>
+</section>
+
+<section id="install" class="band">
+  <div class="wrap">
+    <div class="head">
+      <div class="k">Get Resolute</div>
+      <h2>Two ways to install.</h2>
+      <p>Pick one and stick with it. A GitHub install and a Google Play install can't update each other.</p>
+    </div>
+    <div class="dl">
+      <div class="card main">
+        <h3>Direct download (APK)</h3>
+        <p class="small">The newest version, straight from GitHub. Signed with the Resolute key, so Android only accepts genuine Resolute updates.</p>
+        <div class="grid3" style="grid-template-columns:minmax(0,1fr);gap:8px">
+          <p class="small" style="margin:0">1. Download the <b>.apk</b> on your Android phone.<br>2. Open it, and allow installing from your browser when Android asks.<br>3. Tap <b>Install</b>.</p>
+        </div>
+        <a class="btn p" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">Download the latest APK</a>
+      </div>
+      <div class="card" id="play">
+        <h3>Google Play early access</h3>
+        <p class="small">Resolute is in early testing on Google Play. Join The Code Bros Insiders, then become a tester to install it from Play with automatic updates.</p>
+        <p class="small" style="margin:0">1. Join the group with the Google account on your phone.<br>2. Open the tester link and tap <b>Become a tester</b>.<br>3. Install from Google Play.</p>
+        <div class="cta" style="margin:auto 0 0">
+          <a class="btn s" href="https://groups.google.com/g/tcbinsiders">1. Join Insiders</a>
+          <a class="btn s" href="https://play.google.com/apps/testing/com.resolute.browser">2. Become a tester</a>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="wrap">
+    <div class="head">
+      <div class="k">Stay safe</div>
+      <h2>Three rules we never break.</h2>
+    </div>
+    <div class="safe">
+      <div class="card"><h3>Official links only</h3><p class="small">Download Resolute only from this page, its GitHub releases or Google Play. Anything else is not Resolute.</p></div>
+      <div class="card"><h3>Never share your seed phrase</h3><p class="small">No website, app or support agent needs it. Resolute will never ask for it, not even on a page that looks like MetaMask.</p></div>
+      <div class="card"><h3>We never DM you first</h3><p class="small">If someone messages you claiming to be Resolute support, it's a scam.</p></div>
+    </div>
+  </div>
+</section>
+
+<section id="faq" style="padding-top:0">
+  <div class="wrap">
+    <div class="head"><div class="k">Questions</div><h2>FAQ</h2></div>
+    <details><summary>Is Resolute free?</summary><p>Yes. Resolute is free to download and use, with no sign-up. Resolute Home shows a few Resolute Picks, partner links that may earn us a commission; they're clearly marked.</p></details>
+    <details><summary>Which phones does it work on?</summary><p>Android phones with a 64-bit ARM processor, which covers almost every phone from the last several years.</p></details>
+    <details><summary>Does Resolute collect my browsing data?</summary><p>No. Resolute Shield checks sites on your phone using a list it downloads; nothing about the pages you visit is sent to us or anyone else.</p></details>
+    <details><summary>Why is it built on Chromium?</summary><p>Chromium is the open-source engine behind Chrome. It means websites work as expected, and Resolute gets Chromium's security fixes. We update to the newest version every month.</p></details>
+    <details><summary>Is the source code open?</summary><p>No. Resolute is proprietary software by The Code Bros. This GitHub page hosts the downloads, the build robot and the app's public settings.</p></details>
+    <details><summary>Who makes Resolute?</summary><p>Rifat, founder of The Code Bros, building it solo from Rangpur, Bangladesh. Say hi on X: <a href="https://x.com/et_rifat">@et_rifat</a>.</p></details>
+  </div>
+</section>
+
+<section class="band final">
+  <div class="wrap">
+    <h2>Try the browser your phone deserves.</h2>
+    <p>Free, built on Chromium, and updated every month. I'd love to hear what you think.</p>
+    <div class="cta">
+      <a class="btn p" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">Download APK</a>
+      <a class="btn s" href="#play">Google Play early access</a>
+    </div>
+  </div>
+</section>
+
+<footer>
+  <div class="wrap">
+    <span>© 2026 The Code Bros · Resolute is built by Rifat. All rights reserved.</span>
+    <span><a href="https://x.com/et_rifat">X @et_rifat</a> · <a href="https://github.com/EfajTahamidRifat/Resolute-public/releases">Releases</a></span>
+  </div>
+</footer>
+</body>
+</html>
