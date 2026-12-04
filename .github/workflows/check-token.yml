@@ -1,0 +1,20 @@
+# Diagnoses SOURCE_TOKEN without printing it.
+name: Check token
+on: workflow_dispatch
+permissions:
+  contents: read
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          T: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          echo "length: ${#T}"
+          case "$T" in github_pat_*) echo "type: fine-grained";; ghp_*) echo "type: classic";; "") echo "type: EMPTY";; *) echo "type: unknown prefix";; esac
+          api() { curl -s -o /tmp/o -w '%{http_code}' -H "Authorization: Bearer $T" -H "Accept: application/vnd.github+json" "https://api.github.com/$1"; }
+          echo "user: $(api user) $(python3 -c 'import json;print(json.load(open("/tmp/o")).get("login"))' 2>/dev/null)"
+          echo "resolute-browser repo: $(api repos/EfajTahamidRifat/resolute-browser)"
+          echo "resolute-browser contents: $(api repos/EfajTahamidRifat/resolute-browser/contents/README.md)"
+          echo "resolute-browser actions: $(api 'repos/EfajTahamidRifat/resolute-browser/actions/runs?per_page=1')"
+          echo "Resolute-public actions: $(api 'repos/EfajTahamidRifat/Resolute-public/actions/runs?per_page=1')"
