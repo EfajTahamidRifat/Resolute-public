@@ -53,6 +53,13 @@ jobs:
               resume=$id; break
             fi
           done
+          # A saved build is only reused when the Chromium version is unchanged: build.sh
+          # gives all sources an old timestamp, so a new Chromium on old output breaks
+          # (run 47441360713, 2026-12-05). A new Chromium version builds from scratch.
+          if ! git -C "$d" diff --quiet "$last" "$head" -- chromium/VERSION; then
+            echo "Chromium version changed: full build."
+            resume=""
+          fi
           [ -n "$resume" ] && args+=(-f resume_run_id="$resume")
           gh workflow run chromium.yml -R "$GITHUB_REPOSITORY" --ref main "${args[@]}"
           echo "Started a build of ${head:0:12} ${resume:+(continuing from run $resume)}" | tee -a "$GITHUB_STEP_SUMMARY"
