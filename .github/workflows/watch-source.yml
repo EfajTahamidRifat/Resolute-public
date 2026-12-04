@@ -24,7 +24,8 @@ jobs:
         run: |
           set -euo pipefail
           url="https://x-access-token:${TOKEN}@github.com/EfajTahamidRifat/resolute-browser.git"
-          head=$(git ls-remote "$url" refs/heads/main | cut -f1)
+          # Skip this repo's own checkout key, which can't see the private repo.
+          head=$(git -c http.https://github.com/.extraheader= ls-remote "$url" refs/heads/main | cut -f1)
           last=$(head -n1 build/source.txt | tr -d '[:space:]')
           [[ "$head" =~ ^[0-9a-f]{40}$ ]] || { echo "can't read the private repo"; exit 1; }
           if [ "$head" = "$last" ]; then echo "No change (${head:0:12})."; exit 0; fi
@@ -32,7 +33,7 @@ jobs:
                     --jq '[.[] | select(.status != "completed")] | length')
           if [ "$running" != "0" ]; then echo "A build is running; will check again later."; exit 0; fi
           d="$RUNNER_TEMP/src"; git init -q "$d"
-          git -C "$d" fetch -q --filter=blob:none "$url" "$head" "$last"
+          git -C "$d" -c http.https://github.com/.extraheader= fetch -q --filter=blob:none "$url" "$head" "$last"
           build=yes
           git -C "$d" diff --quiet "$last" "$head" -- chromium/ && build=no
           echo "$head" > build/source.txt
