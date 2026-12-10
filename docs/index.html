@@ -44,6 +44,12 @@ nav .wrap{display:flex;align-items:center;justify-content:space-between;height:6
 .btn.s:hover{border-color:#44444f}
 .btn.sm{min-height:40px;padding:0 16px;font-size:14px;border-radius:12px}
 .btn svg{width:20px;height:20px}
+button.btn{border:0;font:inherit;font-weight:600;color:#fff;cursor:pointer}
+.support{display:grid;grid-template-columns:minmax(0,1.2fr) minmax(0,1fr);gap:16px;align-items:stretch}
+.payid{display:flex;align-items:center;justify-content:space-between;gap:12px;flex-wrap:wrap;padding:18px 20px;border:1px solid var(--line);border-radius:16px;background:var(--bg);margin:14px 0}
+.payid b{font-size:clamp(26px,5vw,34px);letter-spacing:.06em;font-variant-numeric:tabular-nums}
+.payid .lbl{display:block;font-size:13px;color:var(--sub);margin-bottom:2px}
+@media(max-width:760px){.support{grid-template-columns:minmax(0,1fr)}}
 .hero{position:relative;overflow:hidden;padding:clamp(48px,8vw,110px) 0 clamp(40px,6vw,80px)}
 .hero::before{content:"";position:absolute;right:-10%;top:-25%;width:760px;height:760px;border-radius:50%;background:radial-gradient(circle,rgba(225,6,0,.35),transparent 65%);pointer-events:none}
 .hero .wrap{position:relative;display:grid;grid-template-columns:minmax(0,1.1fr) minmax(0,.9fr);gap:clamp(32px,5vw,72px);align-items:center}
@@ -115,6 +121,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
       <a class="hide" href="#features">Features</a>
       <a class="hide" href="#install">Install</a>
       <a class="hide" href="#faq">FAQ</a>
+      <a class="hide" href="#support">Support</a>
       <a class="btn p sm" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">Download</a>
     </div>
   </div>
@@ -241,6 +248,33 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
   </div>
 </section>
 
+<section id="support" style="padding-top:0">
+  <div class="wrap">
+    <div class="head">
+      <div class="k">Support Resolute</div>
+      <h2>Help keep Resolute free.</h2>
+      <p>Resolute is built solo and stays free, with no sign-up and no selling your data. If it helps you, a tip keeps the monthly Chromium updates and new features coming.</p>
+    </div>
+    <div class="support">
+      <div class="card main">
+        <h3>Tip with Binance Pay</h3>
+        <p class="small">In the Binance app, open <b>Pay</b>, tap <b>Send</b>, choose <b>Binance ID</b> and enter:</p>
+        <div class="payid">
+          <span><span class="lbl">Official Binance ID</span><b id="bid">887005809</b></span>
+          <button class="btn p sm" id="copybid" type="button">Copy ID</button>
+        </div>
+        <p class="small" style="margin:0">Any coin, any amount. A tip is a gift: it doesn't unlock anything, and Resolute stays the same for everyone.</p>
+      </div>
+      <div class="card">
+        <h3>Check before you send</h3>
+        <p class="small">This page is the only place we publish our Binance ID. The name on the Binance screen should match before you confirm. We never ask for tips in DMs, and a tip is never needed to "unlock" or "verify" anything.</p>
+        <h3 style="margin-top:18px">Free ways to help</h3>
+        <p class="small" style="margin:0">Tell a friend, share Resolute on X, or send feedback to <a href="https://x.com/et_rifat">@et_rifat</a>.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
 <section id="faq" style="padding-top:0">
   <div class="wrap">
     <div class="head"><div class="k">Questions</div><h2>FAQ</h2></div>
@@ -260,6 +294,7 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
     <div class="cta">
       <a class="btn p" href="https://github.com/EfajTahamidRifat/Resolute-public/releases/latest">Download APK</a>
       <a class="btn s" href="#play">Google Play early access</a>
+      <a class="btn s" href="#support">Support Resolute</a>
     </div>
   </div>
 </section>
@@ -267,8 +302,15 @@ footer a{text-decoration:none}footer a:hover{color:var(--ink)}
 <footer>
   <div class="wrap">
     <span>© 2026 The Code Bros · Resolute is built by Rifat. All rights reserved.</span>
-    <span><a href="https://x.com/et_rifat">X @et_rifat</a> · <a href="https://github.com/EfajTahamidRifat/Resolute-public/releases">Releases</a></span>
+    <span><a href="#support">Support Resolute</a> · <a href="https://x.com/et_rifat">X @et_rifat</a> · <a href="https://github.com/EfajTahamidRifat/Resolute-public/releases">Releases</a></span>
   </div>
 </footer>
+<script>
+document.getElementById('copybid').addEventListener('click',function(){
+  var b=this,id=document.getElementById('bid').textContent;
+  function done(){b.textContent='Copied';setTimeout(function(){b.textContent='Copy ID'},1800)}
+  if(navigator.clipboard){navigator.clipboard.writeText(id).then(done,function(){prompt('Binance ID',id)})}else{prompt('Binance ID',id)}
+});
+</script>
 </body>
 </html>
