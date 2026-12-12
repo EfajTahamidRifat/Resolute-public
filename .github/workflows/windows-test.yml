@@ -1,0 +1,121 @@
+# Resolute for Windows, step 1: a test, not a release.
+# Measures whether GitHub's free Windows computers can build Chromium at all:
+# free disk, download time and build speed (steps per hour). It builds plain
+# Chromium (no Resolute changes yet) for up to about 5 hours, then stops and
+# reports. Nothing is uploaded.
+name: Windows build test
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Chromium version"
+        default: "159.0.8154.58"
+      runner:
+        description: "GitHub Windows machine"
+        default: "windows-2025"
+
+concurrency:
+  group: windows-test
+  cancel-in-progress: true
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ${{ inputs.runner }}
+    timeout-minutes: 355
+    defaults:
+      run:
+        shell: pwsh
+    env:
+      DEPOT_TOOLS_WIN_TOOLCHAIN: "0"   # use the Visual Studio already on the machine
+      DEPOT_TOOLS_UPDATE: "0"
+      V: ${{ inputs.version }}
+    steps:
+      - name: Machine and disk
+        run: |
+          if ($env:V -notmatch '^\d+\.\d+\.\d+\.\d+$') { throw "bad version" }
+          "Deadline: $([DateTimeOffset]::UtcNow.AddMinutes(300).ToUnixTimeSeconds())" | Out-Host
+          "DEADLINE=$([DateTimeOffset]::UtcNow.AddMinutes(300).ToUnixTimeSeconds())" >> $env:GITHUB_ENV
+          Get-PSDrive -PSProvider FileSystem | Format-Table Name, @{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}, @{n='UsedGB';e={[math]::Round($_.Used/1GB,1)}}
+          "CPUs: $env:NUMBER_OF_PROCESSORS"
+          & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere.exe" -latest -format value -property catalog_productDisplayVersion
+          Get-ChildItem "${env:ProgramFiles(x86)}\Windows Kits\10\Include" -ErrorAction SilentlyContinue | Select-Object -ExpandProperty Name
+
+      - name: Pick the work drive
+        run: |
+          # Chromium needs a lot of space: use the drive with the most free.
+          $d = Get-PSDrive -PSProvider FileSystem | Where-Object { $_.Free } | Sort-Object Free -Descending | Select-Object -First 1
+          $root = "$($d.Name):\r"
+          New-Item -ItemType Directory -Force $root | Out-Null
+          "Work drive: $root ($([math]::Round($d.Free/1GB,1)) GB free)"
+          "ROOT=$root" >> $env:GITHUB_ENV
+          git config --global core.longpaths true
+          git config --global core.autocrlf false
+          git config --global core.filemode false
+
+      - name: Install depot_tools
+        run: |
+          git clone -q --depth 1 https://chromium.googlesource.com/chromium/tools/depot_tools.git "$env:ROOT\depot_tools"
+          "$env:ROOT\depot_tools" >> $env:GITHUB_PATH
+
+      - name: Download Chromium
+        run: |
+          $t = Get-Date
+          Set-Location $env:ROOT
+          @"
+          solutions = [{
+            "name": "src",
+            "url": "https://chromium.googlesource.com/chromium/src.git",
+            "managed": False,
+            "custom_vars": {"checkout_configuration": "small"},
+          }]
+          target_os = ["win"]
+          "@ | Set-Content -Encoding ascii .gclient
+          gclient sync --revision "src@refs/tags/$env:V" --no-history --nohooks --force -D --jobs 8
+          if ($LASTEXITCODE) { throw "sync failed" }
+          gclient runhooks
+          if ($LASTEXITCODE) { throw "runhooks failed" }
+          "Download took $([math]::Round(((Get-Date)-$t).TotalMinutes)) min"
+          Get-PSDrive -PSProvider FileSystem | Format-Table Name, @{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}
+
+      - name: Build plain Chromium until the deadline
+        run: |
+          Set-Location "$env:ROOT\src"
+          New-Item -ItemType Directory -Force out\win | Out-Null
+          @"
+          target_os = "win"
+          target_cpu = "x64"
+          is_debug = false
+          is_component_build = false
+          is_official_build = true
+          chrome_pgo_phase = 0
+          dcheck_always_on = false
+          symbol_level = 0
+          blink_symbol_level = 0
+          v8_symbol_level = 0
+          proprietary_codecs = true
+          ffmpeg_branding = "Chrome"
+          treat_warnings_as_errors = false
+          use_siso = false
+          disable_fieldtrial_testing_config = true
+          "@ | Set-Content -Encoding ascii out\win\args.gn
+          gn gen out\win
+          if ($LASTEXITCODE) { throw "gn gen failed" }
+          $left = [int]$env:DEADLINE - [DateTimeOffset]::UtcNow.ToUnixTimeSeconds()
+          "Building for $([math]::Round($left/60)) min"
+          $t = Get-Date
+          $p = Start-Process -FilePath cmd.exe -ArgumentList "/c ninja -C out\win chrome > $env:ROOT\ninja.log 2>&1" -NoNewWindow -PassThru
+          if (-not $p.WaitForExit($left * 1000)) { taskkill /T /F /PID $p.Id | Out-Null; "Stopped at the deadline" }
+          $mins = ((Get-Date)-$t).TotalMinutes
+          $last = Select-String -Path "$env:ROOT\ninja.log" -Pattern '^\[(\d+)/(\d+)\]' | Select-Object -Last 1
+          if ($last) {
+            $done = [int]$last.Matches[0].Groups[1].Value; $all = [int]$last.Matches[0].Groups[2].Value
+            "RESULT: $done of $all steps in $([math]::Round($mins)) min = $([math]::Round($done/$mins*60)) steps/hour, $([math]::Round(100*$done/$all,1)) %"
+            "RESULT: $done of $all steps in $([math]::Round($mins)) min" >> $env:GITHUB_STEP_SUMMARY
+          }
+          Get-Content "$env:ROOT\ninja.log" -Tail 15
+          Get-PSDrive -PSProvider FileSystem | Format-Table Name, @{n='FreeGB';e={[math]::Round($_.Free/1GB,1)}}
+          "Build output size: $([math]::Round((Get-ChildItem out\win -Recurse -File | Measure-Object Length -Sum).Sum/1GB,1)) GB"
