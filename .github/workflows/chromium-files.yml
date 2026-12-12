@@ -1,0 +1,35 @@
+# Helper for updating patches: prints open-source Chromium files (or finds where a
+# file moved) for one Chromium version. Shows Chromium's public code only.
+name: Show Chromium files
+
+on:
+  workflow_dispatch:
+    inputs:
+      version: {description: "Chromium version", required: true}
+      files: {description: "Paths to print (space separated)", default: ""}
+      find: {description: "File name pattern to locate (grep -E on paths)", default: ""}
+
+permissions:
+  contents: read
+
+jobs:
+  show:
+    runs-on: ubuntu-latest
+    steps:
+      - env:
+          V: ${{ inputs.version }}
+          FILES: ${{ inputs.files }}
+          FIND: ${{ inputs.find }}
+        run: |
+          [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version"; exit 1; }
+          if [ -n "$FIND" ]; then
+            git init -q c && cd c
+            git fetch -q --depth 1 --filter=blob:none https://chromium.googlesource.com/chromium/src.git "refs/tags/$V"
+            git ls-tree -r --name-only FETCH_HEAD | grep -E -- "$FIND" | sed 's/^/FOUND /' | head -50
+            cd ..
+          fi
+          for f in $FILES; do
+            echo "=== FILE $f"
+            curl -fsS --retry 3 "https://chromium.googlesource.com/chromium/src/+/refs/tags/$V/$f?format=TEXT" | base64 -d | cat -n || echo "(missing)"
+            echo "=== END $f"
+          done
