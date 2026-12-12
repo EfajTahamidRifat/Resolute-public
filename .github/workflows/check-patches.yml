@@ -1,0 +1,64 @@
+# Quick check (a few minutes): do Resolute's patches still apply to a Chromium
+# version? Downloads only the Chromium files the patches touch, applies the
+# patches in order and reports which fail. Prints file names only, never patch
+# contents (the patches are in the private repo).
+name: Check patches
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "Chromium version (empty = chromium/VERSION)"
+        default: ""
+      source_sha:
+        description: "Private source commit (empty = newest)"
+        default: ""
+
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get Resolute patches (private)
+        env:
+          TOKEN: ${{ secrets.SOURCE_TOKEN }}
+          SHA: ${{ inputs.source_sha }}
+        run: |
+          url="https://x-access-token:${TOKEN}@github.com/EfajTahamidRifat/resolute-browser.git"
+          ref="${SHA:-main}"
+          git init -q src-res
+          git -C src-res -c http.https://github.com/.extraheader= fetch -q --depth 1 "$url" "$ref"
+          git -C src-res checkout -q FETCH_HEAD
+          echo "Resolute source $(git -C src-res rev-parse --short HEAD)"
+      - name: Apply patches to Chromium files
+        env:
+          V: ${{ inputs.version }}
+        run: |
+          v="${V:-$(cat src-res/chromium/VERSION)}"
+          [[ "$v" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version"; exit 1; }
+          echo "Chromium $v" | tee -a "$GITHUB_STEP_SUMMARY"
+          mkdir tree && cd tree && git init -q
+          files=$(grep -h '^--- a/' ../src-res/chromium/patches/*.patch | sed 's#^--- a/##' | sort -u)
+          for f in $files; do
+            mkdir -p "$(dirname "$f")"
+            curl -fsS --retry 3 "https://chromium.googlesource.com/chromium/src/+/refs/tags/$v/$f?format=TEXT" | base64 -d > "$f" \
+              || { echo "MISSING in Chromium $v: $f"; rm -f "$f"; }
+          done
+          git add -A && git -c user.name=x -c user.email=x@x commit -qm base
+          ok=1
+          for p in ../src-res/chromium/patches/*.patch; do
+            n=$(basename "$p")
+            if git apply "$p" 2>/tmp/err; then
+              echo "OK    $n"
+            else
+              ok=0
+              echo "FAIL  $n" | tee -a "$GITHUB_STEP_SUMMARY"
+              grep -E '^error: (patch failed|.*does not exist|.*No such file)' /tmp/err | sed 's/^/        /' | tee -a "$GITHUB_STEP_SUMMARY"
+              # keep going with the files that do apply, so later patches are checked too
+              git apply --reject "$p" >/dev/null 2>&1 || true
+              find . -name '*.rej' -delete
+            fi
+          done
+          [ $ok = 1 ]
