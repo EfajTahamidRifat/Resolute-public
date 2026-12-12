@@ -1,0 +1,92 @@
+# Moves Resolute's patches onto a new Chromium version with git's 3-way merge.
+# Downloads only the Chromium files the patches touch, at the old versions the
+# patches were made on and at the new version, merges each patch, and pushes the
+# refreshed patches to branch "rebase/<version>" in the PRIVATE repo for review.
+# Logs show patch and file names only, never contents. Patches that can't be
+# merged automatically are left unchanged and listed as FAIL.
+name: Rebase patches
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: "New Chromium version (empty = chromium/VERSION)"
+        default: ""
+      old_versions:
+        description: "Chromium versions the patches were made on (space separated)"
+        default: "156.0.8078.47 158.0.8127.22 158.0.8127.36 158.0.8127.42 159.0.8154.18 159.0.8154.33 159.0.8154.58"
+
+permissions:
+  contents: read
+
+jobs:
+  rebase:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Get Resolute source (private)
+        env:
+          TOKEN: ${{ secrets.SOURCE_TOKEN }}
+        run: |
+          git clone -q --depth 1 -c http.https://github.com/.extraheader= \
+            "https://x-access-token:${TOKEN}@github.com/EfajTahamidRifat/resolute-browser.git" res
+          echo "Resolute source $(git -C res rev-parse --short HEAD)"
+
+      - name: Rebase
+        env:
+          V: ${{ inputs.version }}
+          OLD: ${{ inputs.old_versions }}
+        run: |
+          v="${V:-$(cat res/chromium/VERSION)}"
+          for x in $v $OLD; do [[ "$x" =~ ^[0-9]+\.[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "bad version $x"; exit 1; }; done
+          echo "NEW=$v" >> "$GITHUB_ENV"
+          echo "Chromium $v" | tee -a "$GITHUB_STEP_SUMMARY"
+          files=$(grep -h '^--- a/' res/chromium/patches/*.patch | sed 's#^--- a/##' | sort -u)
+          fetch() {  # version -> files into ./tree (missing ones removed)
+            for f in $files; do
+              mkdir -p "tree/$(dirname "$f")"
+              curl -fsS --retry 3 "https://chromium.googlesource.com/chromium/src/+/refs/tags/$1/$f?format=TEXT" 2>/dev/null \
+                | base64 -d > "tree/$f.tmp" 2>/dev/null && [ -s "tree/$f.tmp" ] && mv "tree/$f.tmp" "tree/$f" || rm -f "tree/$f.tmp"
+            done
+          }
+          git init -q tree
+          git -C tree config user.name x; git -C tree config user.email x@x
+          # Old versions first, so the blobs the patches were made against exist for --3way.
+          for o in $OLD; do fetch "$o"; git -C tree add -A; git -C tree commit -qm "$o" --allow-empty; done
+          git -C tree rm -rq --cached . ; find tree -mindepth 1 -maxdepth 1 ! -name .git -exec rm -rf {} +
+          fetch "$v"; git -C tree add -A; git -C tree commit -qm "$v"
+          mkdir out
+          ok=1
+          for p in res/chromium/patches/*.patch; do
+            n=$(basename "$p")
+            if git -C tree apply "../$p" 2>/dev/null; then
+              echo "OK      $n"
+              cp "$p" "out/$n"
+            elif git -C tree apply --3way "../$p" >/tmp/log 2>&1 && ! git -C tree diff --name-only --diff-filter=U | grep -q .; then
+              echo "MERGED  $n" | tee -a "$GITHUB_STEP_SUMMARY"
+              git -C tree diff HEAD --no-color --no-ext-diff > "out/$n"
+            else
+              ok=0
+              echo "FAIL    $n" | tee -a "$GITHUB_STEP_SUMMARY"
+              git -C tree diff --name-only --diff-filter=U | sed 's/^/          conflict: /' | tee -a "$GITHUB_STEP_SUMMARY"
+              grep -E '^error:' /tmp/log | grep -v 'patch does not apply' | sed 's/^/          /' | tee -a "$GITHUB_STEP_SUMMARY"
+              git -C tree reset -q --hard HEAD
+              # keep what does apply so later patches see it
+              git -C tree apply --reject "../$p" >/dev/null 2>&1 || true
+              find tree -name '*.rej' -delete
+            fi
+            git -C tree add -A; git -C tree commit -qm "$n" --allow-empty
+          done
+          echo "OK=$ok" >> "$GITHUB_ENV"
+
+      - name: Push refreshed patches to the private repo
+        run: |
+          cd res
+          b="rebase/$NEW"
+          git checkout -q -b "$b"
+          cp ../out/*.patch chromium/patches/
+          git add chromium/patches
+          if git diff --cached --quiet; then echo "No patch changed."; exit 0; fi
+          git -c user.name="Efaj Tahamid" -c user.email="163625968+EfajTahamidRifat@users.noreply.github.com" \
+            commit -qm "Patches rebased onto Chromium $NEW (automatic 3-way merge; review before merging)"
+          git push -q -f origin "$b"
+          echo "Pushed branch $b with $(git diff --name-only HEAD~1 | wc -l) refreshed patches" | tee -a "$GITHUB_STEP_SUMMARY"
