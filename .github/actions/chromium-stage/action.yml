@@ -120,7 +120,6 @@ runs:
           http://azure.archive.ubuntu.com/ubuntu/ \
           http://archive.ubuntu.com/ubuntu/ \
           https://mirrors.edge.kernel.org/ubuntu/ \
-          http://mirror.math.princeton.edu/pub/ubuntu/ \
           | sudo tee /etc/apt/apt-mirrors.txt > /dev/null
         if [ -f /etc/apt/sources.list.d/ubuntu.sources ]; then
           sudo sed -i -E 's#https?://security\.ubuntu\.com/ubuntu/?#mirror+file:/etc/apt/apt-mirrors.txt#' \
