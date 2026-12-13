@@ -998,7 +998,13 @@ def main():
     for t in (t_install, t_launch, t_example, t_wiki, t_ublock, t_metamask, t_listed,
               t_wallet_opens, t_wallet_setup, t_wallet_approve, t_wallet_cleanup, t_open_extension, t_home, t_tabs, t_shield, t_home_rebuild):
         t()
-    (OUT / "logcat.txt").write_text(adb("logcat", "-d", "-v", "time", timeout=300))
+    full = adb("logcat", "-d", "-v", "time", timeout=300)
+    (OUT / "logcat.txt").write_text(full)
+    # Small excerpt for crashes (the full log only goes to the artifact): Chromium's own
+    # FATAL/CHECK lines, Java crashes and native crash dumps.
+    keep = [l for l in full.splitlines()
+            if re.search(r"FATAL|CHECK|AndroidRuntime|DEBUG  |\bF/|libc  |chromium|cr_|resolute", l)]
+    (OUT / "logcat-crash.txt").write_text("\n".join(keep[-3000:]))
     # "App isn't responding" and crash reports, with the stack of every thread. Android keeps
     # them in its dropbox; reading them needs no root.
     for tag in ("data_app_anr", "data_app_crash", "data_app_native_crash"):
