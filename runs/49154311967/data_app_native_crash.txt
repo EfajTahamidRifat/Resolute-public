@@ -1,0 +1,546 @@
+Drop box contents: 78 entries
+Max entries: 1000
+Low priority rate limit period: 2000 ms
+Low priority tags: {data_app_wtf, keymaster, system_server_wtf, system_app_strictmode, system_app_wtf, system_server_strictmode, data_app_strictmode, netstats}
+Searching for: data_app_native_crash
+
+========================================
+2026-12-13 19:38:51 data_app_native_crash (text, 2638 bytes)
+Process: com.resolute.browser
+PID: 4417
+UID: 10192
+Frozen: false
+Flags: 0x30e83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 1313
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:38:51.322835615+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 4417, tid: 4417, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5ad53d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000001dc6af  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:39:28 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 5632
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 702
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:39:28.121780395+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 5632, tid: 5632, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0d3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 000000000021d43f  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:41:01 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 6244
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 503
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:41:01.294841847+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 6244, tid: 6244, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a163d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000001dec8f  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:42:31 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 6665
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 512
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:42:31.817031570+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 6665, tid: 6665, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0d3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000002220df  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:44:32 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 6789
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 802
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:44:32.390928763+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 6789, tid: 6789, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a163d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000001dec8f  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:47:26 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7212
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 537
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:47:26.564199506+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7212, tid: 7212, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0c3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000002220df  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:49:21 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7321
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 479
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:49:21.045705813+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7321, tid: 7321, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0d3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000002220df  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:51:48 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7389
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 478
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:51:48.340106293+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7389, tid: 7389, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0c3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000002220df  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:53:18 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7456
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 468
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:53:18.629890060+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7456, tid: 7456, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0d3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000002220df  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:53:37 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7572
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 485
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:53:37.079958896+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7572, tid: 7572, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a033d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 00000000001ded97  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:55:20 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 7997
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 513
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:55:20.176127821+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7997, tid: 7997, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0c3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 000000000025ec8f  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
+========================================
+2026-12-13 19:56:25 data_app_native_crash (text, 2637 bytes)
+Process: com.resolute.browser
+PID: 8160
+UID: 10192
+Frozen: false
+Flags: 0x30e83e44
+Package: com.resolute.browser v815401898 (159.0.8154.58)
+Foreground: Yes
+Process-Runtime: 485
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:56:25.054402486+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 8160, tid: 8160, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 11 (SIGSEGV), code 2 (SEGV_ACCERR), fault addr 0x00007ddaead7331c
+    rax 00007dddf5a0d3d0  rbx 00007ddb79e5e210  rcx 000000005c000000  rdx 00007ddb46ec2fff
+    r8  0000000000000002  r9  00007fffa15f2e00  r10 0000000000000002  r11 0000000000000246
+    r12 0000000000000000  r13 00007dde09e5601d  r14 00007ddb3740828f  r15 00007ddb3740b323
+    rdi 00007ddb79e5e210  rsi 00007ddb3740828f
+    rbp 0000000000000002  rsp 00007fffa15f2d48  rip 00007ddaead7331c
+13 total frames
+backtrace:
+      #00 pc 000000000839d31c  /data/app/~~szj19XQsxwDywqqQzxifGw==/com.resolute.browser-qfEFipuFxWW45aTqjQMtNA==/lib/arm64/libchrome.so
+      #01 pc 0000000000030de2  /apex/com.android.art/lib64/libjavacore.so (android::jnihelp::ThrowException(_JNIEnv*, char const*, char const*, ...)+322) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #02 pc 0000000000000002  <unknown>
+      #03 pc 000000000002440f  /apex/com.android.art/lib64/libjavacore.so (Linux_access(_JNIEnv*, _jobject*, _jstring*, int)+159) (BuildId: 9334470c4c7e1c77971dd4b0a491c1bf)
+      #04 pc 0000000000000007  <unknown>
+      #05 pc 0000000000014725  /system/framework/x86_64/boot-core-libart.oat (art_jni_trampoline+149) (BuildId: c911715b6725728b3859901bda26097247ebf880)
+      #06 pc 0000000000252dd7  [anon:dalvik-/system/framework/boot-framework-adservices.art]
+      #07 pc 0000000000237c77  /system/framework/x86_64/boot-framework.oat (android.app.ActivityThread$AndroidOs.access+423) (BuildId: e4c2202f7e80276bcdbfa046249d896342205aa9)
+      #08 pc 0000000000221cc7  [anon:dalvik-main space (region space)]
+      #09 pc 00000000001634cd  /system/framework/x86_64/boot.oat (java.io.UnixFileSystem.checkAccess+429) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #10 pc 00000000007fb027  [stack]
+      #11 pc 0000000000151341  /system/framework/x86_64/boot.oat (java.io.File.exists+337) (BuildId: c78b6b6270062f2e659e76e5f8dac6d757f47ca6)
+      #12 pc 0000000000000001  <unknown>
+
