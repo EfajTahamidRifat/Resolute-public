@@ -1,0 +1,1182 @@
+12-13 19:58:59.658 I/cr_WVCFactoryProvider( 1740): Loaded version=113.0.5672.136 minSdkVersion=29 isBundle=false multiprocess=true packageId=2
+12-13 19:58:59.745 I/cr_SplitCompatApp( 2568): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=true processName=com.android.chrome isIsolated=false
+12-13 19:58:59.788 I/cr_LibraryLoader( 2568): Loading monochrome_64 from within /data/app/~~JLdUDPZbDGiD5KMfXQW-lw==/com.android.chrome-iP63Sg7WE48Ghtb_mNiKew==/Chrome.apk
+12-13 19:58:59.789 I/cr_Linker( 2568): loadLibraryImplLocked: monochrome_64, relroMode=1
+12-13 19:58:59.805 I/cr_VariationsUtils( 1740): Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed_new"
+12-13 19:58:59.805 I/cr_VariationsUtils( 1740): Failed reading seed file "/data/user/0/com.google.android.googlequicksearchbox/app_webview/variations_seed"
+12-13 19:58:59.805 I/cr_VariationsUtils( 1740): Requesting new seed from IVariationsSeedServer
+12-13 19:58:59.820 I/ActivityManager(  524): Start proc 2741:com.google.android.webview:webview_service/u0a134 for service {com.google.android.webview/org.chromium.android_webview.services.VariationsSeedServer}
+12-13 19:58:59.833 I/cr_LibraryLoader( 1740): Successfully loaded native library
+12-13 19:58:59.834 I/cr_CachingUmaRecorder( 1740): Flushed 8 samples from 8 histograms.
+12-13 19:59:00.005 I/cr_LibraryLoader( 2568): Successfully loaded native library
+12-13 19:59:00.005 I/cr_CachingUmaRecorder( 2568): Flushed 22 samples from 21 histograms.
+12-13 19:59:00.699 I/cr_WebViewApkApp( 2741): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview:webview_service
+12-13 19:59:01.137 I/cr_VariationsUtils( 2741): Scheduling seed download job
+12-13 19:59:01.772 I/cr_VariationsUtils( 2741): Downloading new seed
+12-13 19:59:01.869 I/cr_VariationsSeedFetch( 2741): Fetched first run seed in 97 ms
+12-13 19:59:04.036 I/cr_CronetLibraryLoader( 1740): Cronet version: 113.0.5672.51, arch: x86_64
+12-13 19:59:04.157 I/cr_CronetLibraryLoader( 2964): Cronet version: 113.0.5672.51, arch: x86_64
+12-13 19:59:06.547 W/.gms.persistent( 1395): Verification of void org.chromium.base.JNIUtils.<init>() took 187.422ms (21.34 bytecodes/s) (1336B approximate peak alloc)
+12-13 19:59:06.548 I/cr_CronetLibraryLoader( 1395): Cronet version: 113.0.5672.51, arch: x86_64
+12-13 19:59:06.818 W/libc    ( 1435): Access denied finding property "ro.hardware.chipname"
+12-13 19:59:08.090 I/WakefulBroadcastRcvr( 1435): Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): Exception in upload method
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.cd.g.a.f.e(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at java.lang.Thread.run(Thread.java:1012)
+12-13 19:59:08.838 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-13 19:59:09.296 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:09.296 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:09.452 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:09.452 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:10.394 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:10.394 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:10.448 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:10.448 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:10.560 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:10.715 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:11.221 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:11.474 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:11.474 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:12.068 E/ActivityManager(  524): Sending non-protected broadcast com.android.settings.battery.action.PERIODIC_JOB_RECHECK from system 1048:com.android.settings/1000 pkg com.android.settings
+12-13 19:59:12.222 W/libc    ( 1435): Access denied finding property "ro.hardware.chipname"
+12-13 19:59:13.752 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:13.753 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:14.023 W/ziparchive( 4369): Unable to open '/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.dm': No such file or directory
+12-13 19:59:14.023 W/ziparchive( 4369): Unable to open '/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.dm': No such file or directory
+12-13 19:59:14.030 I/artd    ( 4369): Running dex2oat: /apex/com.android.art/bin/art_exec --drop-capabilities --set-task-profile=Dex2OatBootComplete --set-priority=background --keep-fds=7:8:9:10 -- /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk --oat-fd=8 --oat-location=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:37 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:160.0.8195.35,app-version-code:815401899,art-version:340818082
+12-13 19:59:14.030 I/artd    ( 4369): Opened FDs: 7:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk 8:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/oat/x86_64/base.odex.7pmDlM.tmp 9:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/oat/x86_64/base.vdex.L9L0MY.tmp 10:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/oat/x86_64/base.odex.swap.8EYbyw.tmp 
+12-13 19:59:14.139 W/dex2oat64( 4376): /apex/com.android.art/bin/dex2oat64 --zip-fd=7 --zip-location=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk --oat-fd=8 --oat-location=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/oat/x86_64/base.odex --output-vdex-fd=9 --swap-fd=10 --class-loader-context=PCL[] --classpath-dir=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ== --instruction-set=x86_64 --instruction-set-features=default --instruction-set-variant=x86_64 --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --runtime-arg -Xtarget-sdk-version:37 --runtime-arg -Xhidden-api-policy:enabled --runtime-arg -Xms64m --runtime-arg -Xmx512m --comments=app-version-name:160.0.8195.35,app-version-code:815401899,art-version:340818082
+12-13 19:59:14.139 I/dex2oat64( 4376): /apex/com.android.art/bin/dex2oat64 --output-vdex-fd=9 --class-loader-context=PCL[] --classpath-dir=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ== --compiler-filter=verify --compilation-reason=install --compact-dex-level=none --max-image-block-size=524288 --resolve-startup-const-strings=true --generate-mini-debug-info --comments=app-version-name:160.0.8195.35,app-version-code:815401899,art-version:340818082
+12-13 19:59:14.411 D/MediaGrants( 1602): Removed 0 media_grants for 0 user for com.resolute.browser. Reason: Mode changed: android:read_external_storage
+12-13 19:59:14.669 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:14.669 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:15.594 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:15.594 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:16.264 I/ArtService(  524): Dexopt result: [packageName = com.resolute.browser] DexContainerFileDexoptResult{dexContainerFile=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk, primaryAbi=true, abi=x86_64, actualCompilerFilter=verify, status=PERFORMED, dex2oatWallTimeMillis=2240, dex2oatCpuTimeMillis=1170, sizeBytes=13788416, sizeBeforeBytes=0}
+12-13 19:59:16.266 V/BackupManagerService(  524): [UserID:0] restoreAtInstall pkg=com.resolute.browser token=1 restoreSet=0
+12-13 19:59:16.510 D/AndroidRuntime( 4458): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 19:59:16.517 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:16.517 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:16.518 I/AndroidRuntime( 4458): Using default boot image
+12-13 19:59:16.518 I/AndroidRuntime( 4458): Leaving lock profiling enabled
+12-13 19:59:16.584 D/nativeloader( 4458): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 19:59:16.635 W/libc    ( 4458): Access denied finding property "ro.product.name_for_attestation"
+12-13 19:59:16.636 W/libc    ( 4458): Access denied finding property "ro.product.brand_for_attestation"
+12-13 19:59:16.636 W/libc    ( 4458): Access denied finding property "ro.product.model_for_attestation"
+12-13 19:59:16.637 D/AndroidRuntime( 4458): Calling main entry com.android.commands.monkey.Monkey
+12-13 19:59:16.637 W/Monkey  ( 4458): args: [-p, com.resolute.browser, -c, android.intent.category.LAUNCHER, 1]
+12-13 19:59:16.638 W/Monkey  ( 4458):  arg: "com.resolute.browser"
+12-13 19:59:16.638 W/Monkey  ( 4458): data="com.resolute.browser"
+12-13 19:59:16.715 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 19:59:16.722 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@874644a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.Main} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=52380 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@b596fbb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{ac1bcd8 com.google.android.apps.chrome.Main} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 19:59:16.736 I/ActivityManager(  524): Start proc 4476:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.Main}
+12-13 19:59:16.740 I/AndroidRuntime( 4458): VM exiting with result code 0.
+12-13 19:59:16.852 V/WindowManager(  524): Sent Transition #6 createdAt=12-13 19:59:16.704 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=8 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.Main} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=52380 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{7a490fd Task{b17d332 #8 type=standard A=10192:com.resolute.browser}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{5ed01f2 com.google.android.apps.chrome.Main} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 19:59:16.852 V/WindowManager(  524):     info={id=6 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{7a490fd Task{b17d332 #8 type=standard A=10192:com.resolute.browser}}} m=OPEN f=NONE leash=Surface(name=Task=8)/@0x669c2cb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fadc043 Task{ac7eed2 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xda1dc5e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-13 19:59:17.076 E/AppHibernationService(  524): Package com.resolute.browser is not installed for user 0
+12-13 19:59:17.076 E/AppHibernationService(  524): Package com.resolute.browser is not installed for any user
+12-13 19:59:17.076 E/AppHibernationService(  524): Package com.resolute.browser is not installed for user 0
+12-13 19:59:17.076 E/AppHibernationService(  524): Package com.resolute.browser is not installed for any user
+12-13 19:59:17.086 D/nativeloader( 4476): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 19:59:17.102 V/GraphicsEnvironment( 4476): ANGLE GameManagerService for com.resolute.browser: false
+12-13 19:59:17.102 V/GraphicsEnvironment( 4476): com.resolute.browser is not listed in per-application setting
+12-13 19:59:17.104 I/cr_SplitCompatApp( 4476): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 19:59:17.115 I/cr_CommandLine( 4476): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 19:59:17.154 I/cr_LibraryLoader( 4476): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 19:59:17.155 I/cr_Linker( 4476): loadLibraryImplLocked: chrome, relroMode=2
+12-13 19:59:17.255 F/libc    ( 4476): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 4476 (esolute.browser), pid 4476 (esolute.browser)
+12-13 19:59:17.621 F/DEBUG   ( 4519): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 19:59:17.621 F/DEBUG   ( 4519): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 19:59:17.621 F/DEBUG   ( 4519): Revision: '0'
+12-13 19:59:17.621 F/DEBUG   ( 4519): ABI: 'x86_64'
+12-13 19:59:17.621 F/DEBUG   ( 4519): Timestamp: 2026-12-13 19:59:17.309921653+0000
+12-13 19:59:17.621 F/DEBUG   ( 4519): Process uptime: 1s
+12-13 19:59:17.621 F/DEBUG   ( 4519): Cmdline: com.resolute.browser
+12-13 19:59:17.621 F/DEBUG   ( 4519): pid: 4476, tid: 4476, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 19:59:17.621 F/DEBUG   ( 4519): uid: 10192
+12-13 19:59:17.621 F/DEBUG   ( 4519): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 19:59:17.621 F/DEBUG   ( 4519):     rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 19:59:17.621 F/DEBUG   ( 4519):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 19:59:17.621 F/DEBUG   ( 4519):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 19:59:17.621 F/DEBUG   ( 4519):     rdi 000000000000117c  rsi 000000000000117c
+12-13 19:59:17.621 F/DEBUG   ( 4519):     rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 19:59:17.621 F/DEBUG   ( 4519): 2 total frames
+12-13 19:59:17.621 F/DEBUG   ( 4519): backtrace:
+12-13 19:59:17.621 F/DEBUG   ( 4519):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 19:59:17.622 F/DEBUG   ( 4519):       #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+12-13 19:59:17.677 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.Main
+12-13 19:59:17.678 W/ActivityTaskManager(  524): Failed to send top-resumed=false to ActivityRecord{6dedf3d u0 com.resolute.browser/com.google.android.apps.chrome.Main t8 f}}
+12-13 19:59:17.752 I/ActivityManager(  524): Process com.resolute.browser (pid 4476) has died: fg  TOP 
+12-13 19:59:17.753 W/InputManager-JNI(  524): Input channel object '96bb330 Splash Screen com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 19:59:17.757 V/WindowManager(  524):     info={id=7 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{fadc043 Task{ac7eed2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xda1dc5e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{7a490fd Task{b17d332 #8 type=standard A=10192:com.resolute.browser}}} m=CLOSE f=NONE leash=Surface(name=Task=8)/@0x669c2cb sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7e88a2d token=android.os.Binder@2927944})/@0xa958650 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-13 19:59:17.768 I/WakefulBroadcastRcvr( 1435): Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-13 19:59:17.996 I/WakefulBroadcastRcvr( 1435): Processing wakeful broadcast: com.google.android.gms.checkin.CHECKIN_START_ACTION
+12-13 19:59:18.131 W/libc    ( 1435): Access denied finding property "ro.hardware.chipname"
+12-13 19:59:18.430 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:18.430 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:18.580 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:18.580 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:19.660 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:19.661 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:20.283 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:20.287 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:20.299 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:23.501 I/HeterodyneSyncScheduler( 1395): Scheduling Phenotype for a PhenotypeSyncImmediately(6, org.chromium.net.cronet) one off with window [1, 2] in seconds [CONTEXT service_id=51 ]
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): Exception in upload method
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.cd.g.a.f.e(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at java.lang.Thread.run(Thread.java:1012)
+12-13 19:59:25.059 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-13 19:59:25.169 D/nativeloader(  524): Configuring clns-18 for other apk . target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand
+12-13 19:59:25.601 I/Launcher.IconCache( 1078): Database bulk icon loading failed, using fallback bulk icon loading for: ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.Main}
+12-13 19:59:27.586 D/CarrierSvcBindHelper( 1047): onPackageAdded: com.resolute.browser
+12-13 19:59:27.593 D/ImsResolver( 1047): maybeAddedImsService, packageName: com.resolute.browser
+12-13 19:59:28.020 D/BootBroadcastReceiver( 1048): refresh periodic job from action=com.android.settings.battery.action.PERIODIC_JOB_RECHECK
+12-13 19:59:28.562 I/SdkSandboxManager(  524): No SDKs used. Skipping SDK data reconcilation for CallingInfo{mUid=10192, mPackageName='com.resolute.browser, mAppProcessToken='null'}
+12-13 19:59:28.562 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:28.562 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:28.661 I/SafetyLabelChangedBroadcastReceiver(  842): received broadcast packageName: com.resolute.browser, current user: UserHandle{0}, packageChangeEvent: NEW_INSTALL, intent user: UserHandle{0}
+12-13 19:59:28.726 I/cr_CronetLibraryLoader( 4160): Cronet version: 113.0.5672.51, arch: x86_64
+12-13 19:59:29.221 I/cr_CronetUrlRequestContext( 4160): destroyNativeStreamLocked org.chromium.net.impl.CronetBidirectionalStream@a3e063e
+12-13 19:59:29.412 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-13 19:59:29.412 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-13 19:59:29.412 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.appwidget.bookmarks.BookmarkThumbnailWidgetProvider} won't be persisted.
+12-13 19:59:29.412 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-13 19:59:29.680 I/BlockstoreStorage( 1435): Clearing Blockstore Data for package com.resolute.browser [CONTEXT service_id=258 ]
+12-13 19:59:30.008 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-13 19:59:30.009 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-13 19:59:30.009 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.appwidget.bookmarks.BookmarkThumbnailWidgetProvider} won't be persisted.
+12-13 19:59:30.009 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-13 19:59:30.050 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderSearch} won't be persisted.
+12-13 19:59:30.050 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.quickactionsearchwidget.QuickActionSearchWidgetProvider$QuickActionSearchWidgetProviderDino} won't be persisted.
+12-13 19:59:30.050 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.appwidget.bookmarks.BookmarkThumbnailWidgetProvider} won't be persisted.
+12-13 19:59:30.050 D/AppWidgetServiceImpl(  524): Provider info from ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.searchwidget.SearchWidgetProvider} won't be persisted.
+12-13 19:59:30.071 I/AiAiEcho( 1595): AppFetcherImplV2 updateApps package:[com.resolute.browser], userId:[0], reason:[package is added.].
+12-13 19:59:42.597 W/libc    ( 5148): Access denied finding property "ro.hardware.chipname"
+12-13 19:59:42.724 I/cr_CronetLibraryLoader( 5063): Cronet version: 113.0.5672.51, arch: x86_64
+12-13 19:59:42.964 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:42.969 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:47.905 I/cr_WebViewApkApp( 5441): Launched version=113.0.5672.136 minSdkVersion=29 isBundle=false processName=com.google.android.webview
+12-13 19:59:48.083 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.083 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.100 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.100 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.116 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.117 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.137 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.178 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.605 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.605 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.625 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.661 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 19:59:48.661 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 19:59:48.742 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:48.769 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.191 D/AndroidRuntime( 5723): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 19:59:51.195 I/AndroidRuntime( 5723): Using default boot image
+12-13 19:59:51.198 I/AndroidRuntime( 5723): Leaving lock profiling enabled
+12-13 19:59:51.261 D/nativeloader( 5723): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 19:59:51.306 W/libc    ( 5723): Access denied finding property "ro.product.name_for_attestation"
+12-13 19:59:51.309 W/libc    ( 5723): Access denied finding property "ro.product.brand_for_attestation"
+12-13 19:59:51.309 W/libc    ( 5723): Access denied finding property "ro.product.model_for_attestation"
+12-13 19:59:51.324 D/AndroidRuntime( 5723): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 19:59:51.477 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.477 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.485 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.485 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.492 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.499 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.507 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.529 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.941 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.942 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:51.967 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:52.119 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:52.146 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 19:59:53.151 D/AndroidRuntime( 5723): Shutting down VM
+12-13 19:59:54.496 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@59f0d4b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=90162 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@dc7b328} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{f8da841 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 19:59:54.496 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://example.com/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 19:59:54.511 I/ActivityManager(  524): Start proc 5867:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 19:59:54.631 D/nativeloader( 5867): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 19:59:54.638 V/GraphicsEnvironment( 5867): ANGLE GameManagerService for com.resolute.browser: false
+12-13 19:59:54.638 V/GraphicsEnvironment( 5867): com.resolute.browser is not listed in per-application setting
+12-13 19:59:54.639 I/cr_SplitCompatApp( 5867): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 19:59:54.645 I/cr_CommandLine( 5867): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 19:59:54.655 I/cr_LibraryLoader( 5867): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 19:59:54.656 I/cr_Linker( 5867): loadLibraryImplLocked: chrome, relroMode=2
+12-13 19:59:54.703 F/libc    ( 5867): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 5867 (esolute.browser), pid 5867 (esolute.browser)
+12-13 19:59:54.833 F/DEBUG   ( 5892): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 19:59:54.833 F/DEBUG   ( 5892): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 19:59:54.833 F/DEBUG   ( 5892): Revision: '0'
+12-13 19:59:54.833 F/DEBUG   ( 5892): ABI: 'x86_64'
+12-13 19:59:54.833 F/DEBUG   ( 5892): Timestamp: 2026-12-13 19:59:54.728730126+0000
+12-13 19:59:54.833 F/DEBUG   ( 5892): Process uptime: 1s
+12-13 19:59:54.833 F/DEBUG   ( 5892): Cmdline: com.resolute.browser
+12-13 19:59:54.833 F/DEBUG   ( 5892): pid: 5867, tid: 5867, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 19:59:54.833 F/DEBUG   ( 5892): uid: 10192
+12-13 19:59:54.833 F/DEBUG   ( 5892): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 19:59:54.833 F/DEBUG   ( 5892):     rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 19:59:54.833 F/DEBUG   ( 5892):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 19:59:54.833 F/DEBUG   ( 5892):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 19:59:54.833 F/DEBUG   ( 5892):     rdi 00000000000016eb  rsi 00000000000016eb
+12-13 19:59:54.833 F/DEBUG   ( 5892):     rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 19:59:54.833 F/DEBUG   ( 5892): 2 total frames
+12-13 19:59:54.833 F/DEBUG   ( 5892): backtrace:
+12-13 19:59:54.833 F/DEBUG   ( 5892):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 19:59:54.833 F/DEBUG   ( 5892):       #01 pc 000000000030eb8c  <anonymous:756cd2069000>
+12-13 19:59:54.842 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 19:59:54.844 I/ActivityManager(  524): Showing crash dialog for package com.resolute.browser u0
+12-13 19:59:54.861 I/ActivityManager(  524): Process com.resolute.browser (pid 5867) has died: fg  TOP 
+12-13 19:59:54.872 V/WindowManager(  524): Sent Transition #10 createdAt=12-13 19:59:54.485 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=9 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=90162 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{ae5897d Task{658c314 #9 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{74dd072 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 19:59:54.872 W/ActivityManager(  524): Ignoring remove of inactive process: ProcessRecord{e4621b2 0:com.resolute.browser/u0a192}
+12-13 19:59:54.888 W/InputManager-JNI(  524): Input channel object 'f823f2f Application Error: com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 19:59:55.343 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{a03f967 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): Exception in upload method
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): com.google.android.apps.gsa.shared.r.d: Error code: 262182
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.ab.bk.d(PG:5)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.ar.d(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.bo.b(PG:5)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.e.a(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.libraries.gsa.c.a.a.run(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bu.cancel(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:17)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.bk.b.h.run(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.bf.execute(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.i(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:12)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.j.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.aj.a(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.m(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.c.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.l(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.common.util.concurrent.d.cancel(PG:8)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.c(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.r.a(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.e(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.c.c(PG:3)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.staticplugins.dc.a.e.a(PG:5)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.n.hh(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.cd.g.a.f.e(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.d(PG:22)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.speech.k.a.g.ks(PG:6)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.o.e(PG:14)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.s3.p.run(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.Executors$RunnableAdapter.call(Executors.java:487)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.FutureTask.run(FutureTask.java:264)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.e.run(PG:2)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.bi.run(PG:1)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor.runWorker(ThreadPoolExecutor.java:1145)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at java.util.concurrent.ThreadPoolExecutor$Worker.run(ThreadPoolExecutor.java:644)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at java.lang.Thread.run(Thread.java:1012)
+12-13 19:59:56.260 E/cr_CronetUrlRequestContext( 1740): 	at com.google.android.apps.gsa.shared.util.c.a.l.run(PG:5)
+12-13 20:01:27.847 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@c224aa7 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://www.wikipedia.org/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=183513 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@182db54} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{a832afd com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:01:27.848 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://www.wikipedia.org/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:01:27.855 I/ActivityManager(  524): Start proc 6036:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:01:27.933 D/AndroidRuntime( 6037): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:27.937 I/AndroidRuntime( 6037): Using default boot image
+12-13 20:01:27.937 I/AndroidRuntime( 6037): Leaving lock profiling enabled
+12-13 20:01:27.983 D/nativeloader( 6036): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:01:27.990 V/GraphicsEnvironment( 6036): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:01:27.990 V/GraphicsEnvironment( 6036): com.resolute.browser is not listed in per-application setting
+12-13 20:01:27.992 I/cr_SplitCompatApp( 6036): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:01:27.995 I/cr_CommandLine( 6036): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:01:28.006 I/cr_LibraryLoader( 6036): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:01:28.007 I/cr_Linker( 6036): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:01:28.018 D/nativeloader( 6037): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:28.047 W/libc    ( 6037): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:28.052 W/libc    ( 6037): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:28.052 W/libc    ( 6037): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:28.053 D/AndroidRuntime( 6037): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:28.054 F/libc    ( 6036): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6036 (esolute.browser), pid 6036 (esolute.browser)
+12-13 20:01:28.195 F/DEBUG   ( 6075): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:01:28.195 F/DEBUG   ( 6075): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:01:28.195 F/DEBUG   ( 6075): Revision: '0'
+12-13 20:01:28.195 F/DEBUG   ( 6075): ABI: 'x86_64'
+12-13 20:01:28.195 F/DEBUG   ( 6075): Timestamp: 2026-12-13 20:01:28.092078969+0000
+12-13 20:01:28.195 F/DEBUG   ( 6075): Process uptime: 1s
+12-13 20:01:28.195 F/DEBUG   ( 6075): Cmdline: com.resolute.browser
+12-13 20:01:28.195 F/DEBUG   ( 6075): pid: 6036, tid: 6036, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:01:28.195 F/DEBUG   ( 6075): uid: 10192
+12-13 20:01:28.195 F/DEBUG   ( 6075): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:01:28.195 F/DEBUG   ( 6075):     rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:01:28.195 F/DEBUG   ( 6075):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:01:28.195 F/DEBUG   ( 6075):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:01:28.195 F/DEBUG   ( 6075):     rdi 0000000000001794  rsi 0000000000001794
+12-13 20:01:28.195 F/DEBUG   ( 6075):     rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:01:28.195 F/DEBUG   ( 6075): 2 total frames
+12-13 20:01:28.195 F/DEBUG   ( 6075): backtrace:
+12-13 20:01:28.195 F/DEBUG   ( 6075):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:01:28.195 F/DEBUG   ( 6075):       #01 pc 000000000030ef1c  <anonymous:756cd2069000>
+12-13 20:01:28.205 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:01:28.221 I/ActivityManager(  524): Process com.resolute.browser (pid 6036) has died: fg  TOP 
+12-13 20:01:28.247 V/WindowManager(  524): Sent Transition #11 createdAt=12-13 20:01:27.842 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=10 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://www.wikipedia.org/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=183513 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{da9486b Task{66da649 #10 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{2e69fc8 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:01:28.705 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{6204450 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:01:29.262 D/AndroidRuntime( 6037): Shutting down VM
+12-13 20:01:33.162 D/AndroidRuntime( 6098): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:33.165 I/AndroidRuntime( 6098): Using default boot image
+12-13 20:01:33.165 I/AndroidRuntime( 6098): Leaving lock profiling enabled
+12-13 20:01:33.220 D/nativeloader( 6098): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:33.248 W/libc    ( 6098): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:33.252 W/libc    ( 6098): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:33.252 W/libc    ( 6098): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:33.253 D/AndroidRuntime( 6098): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:34.278 D/AndroidRuntime( 6098): Shutting down VM
+12-13 20:01:38.177 D/AndroidRuntime( 6118): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:38.181 I/AndroidRuntime( 6118): Using default boot image
+12-13 20:01:38.181 I/AndroidRuntime( 6118): Leaving lock profiling enabled
+12-13 20:01:38.237 D/nativeloader( 6118): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:38.266 W/libc    ( 6118): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:38.266 W/libc    ( 6118): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:38.266 W/libc    ( 6118): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:38.267 D/AndroidRuntime( 6118): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:39.297 D/AndroidRuntime( 6118): Shutting down VM
+12-13 20:01:43.197 D/AndroidRuntime( 6137): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:43.200 I/AndroidRuntime( 6137): Using default boot image
+12-13 20:01:43.200 I/AndroidRuntime( 6137): Leaving lock profiling enabled
+12-13 20:01:43.254 D/nativeloader( 6137): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:43.277 W/libc    ( 6137): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:43.278 W/libc    ( 6137): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:43.278 W/libc    ( 6137): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:43.278 D/AndroidRuntime( 6137): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:44.308 D/AndroidRuntime( 6137): Shutting down VM
+12-13 20:01:48.206 D/AndroidRuntime( 6154): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:48.209 I/AndroidRuntime( 6154): Using default boot image
+12-13 20:01:48.209 I/AndroidRuntime( 6154): Leaving lock profiling enabled
+12-13 20:01:48.263 D/nativeloader( 6154): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:48.287 W/libc    ( 6154): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:48.287 W/libc    ( 6154): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:48.287 W/libc    ( 6154): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:48.288 D/AndroidRuntime( 6154): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:49.310 D/AndroidRuntime( 6154): Shutting down VM
+12-13 20:01:53.212 D/AndroidRuntime( 6173): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:53.215 I/AndroidRuntime( 6173): Using default boot image
+12-13 20:01:53.215 I/AndroidRuntime( 6173): Leaving lock profiling enabled
+12-13 20:01:53.271 D/nativeloader( 6173): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:53.299 W/libc    ( 6173): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:53.304 W/libc    ( 6173): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:53.304 W/libc    ( 6173): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:53.305 D/AndroidRuntime( 6173): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:54.322 D/AndroidRuntime( 6173): Shutting down VM
+12-13 20:01:58.235 D/AndroidRuntime( 6190): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:01:58.238 I/AndroidRuntime( 6190): Using default boot image
+12-13 20:01:58.238 I/AndroidRuntime( 6190): Leaving lock profiling enabled
+12-13 20:01:58.293 D/nativeloader( 6190): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:01:58.317 W/libc    ( 6190): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:01:58.317 W/libc    ( 6190): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:01:58.318 W/libc    ( 6190): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:01:58.318 D/AndroidRuntime( 6190): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:01:59.339 D/AndroidRuntime( 6190): Shutting down VM
+12-13 20:02:00.740 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 20:02:00.740 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 20:02:03.240 D/AndroidRuntime( 6229): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:03.243 I/AndroidRuntime( 6229): Using default boot image
+12-13 20:02:03.243 I/AndroidRuntime( 6229): Leaving lock profiling enabled
+12-13 20:02:03.299 D/nativeloader( 6229): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:03.323 W/libc    ( 6229): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:03.323 W/libc    ( 6229): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:03.323 W/libc    ( 6229): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:03.324 D/AndroidRuntime( 6229): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:04.351 D/AndroidRuntime( 6229): Shutting down VM
+12-13 20:02:08.251 D/AndroidRuntime( 6246): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:08.254 I/AndroidRuntime( 6246): Using default boot image
+12-13 20:02:08.254 I/AndroidRuntime( 6246): Leaving lock profiling enabled
+12-13 20:02:08.311 D/nativeloader( 6246): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:08.335 W/libc    ( 6246): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:08.335 W/libc    ( 6246): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:08.335 W/libc    ( 6246): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:08.336 D/AndroidRuntime( 6246): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:09.358 D/AndroidRuntime( 6246): Shutting down VM
+12-13 20:02:13.258 D/AndroidRuntime( 6263): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:13.262 I/AndroidRuntime( 6263): Using default boot image
+12-13 20:02:13.262 I/AndroidRuntime( 6263): Leaving lock profiling enabled
+12-13 20:02:13.316 D/nativeloader( 6263): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:13.344 W/libc    ( 6263): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:13.344 W/libc    ( 6263): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:13.344 W/libc    ( 6263): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:13.345 D/AndroidRuntime( 6263): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:14.371 D/AndroidRuntime( 6263): Shutting down VM
+12-13 20:02:18.276 D/AndroidRuntime( 6280): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:18.280 I/AndroidRuntime( 6280): Using default boot image
+12-13 20:02:18.280 I/AndroidRuntime( 6280): Leaving lock profiling enabled
+12-13 20:02:18.334 D/nativeloader( 6280): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:18.358 W/libc    ( 6280): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:18.358 W/libc    ( 6280): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:18.358 W/libc    ( 6280): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:18.359 D/AndroidRuntime( 6280): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:19.381 D/AndroidRuntime( 6280): Shutting down VM
+12-13 20:02:23.283 D/AndroidRuntime( 6297): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:23.287 I/AndroidRuntime( 6297): Using default boot image
+12-13 20:02:23.287 I/AndroidRuntime( 6297): Leaving lock profiling enabled
+12-13 20:02:23.341 D/nativeloader( 6297): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:23.364 W/libc    ( 6297): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:23.365 W/libc    ( 6297): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:23.365 W/libc    ( 6297): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:23.366 D/AndroidRuntime( 6297): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:24.390 D/AndroidRuntime( 6297): Shutting down VM
+12-13 20:02:28.295 D/AndroidRuntime( 6315): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:28.298 I/AndroidRuntime( 6315): Using default boot image
+12-13 20:02:28.298 I/AndroidRuntime( 6315): Leaving lock profiling enabled
+12-13 20:02:28.353 D/nativeloader( 6315): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:28.377 W/libc    ( 6315): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:28.377 W/libc    ( 6315): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:28.377 W/libc    ( 6315): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:28.378 D/AndroidRuntime( 6315): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:29.397 D/AndroidRuntime( 6315): Shutting down VM
+12-13 20:02:33.297 D/AndroidRuntime( 6334): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:33.301 I/AndroidRuntime( 6334): Using default boot image
+12-13 20:02:33.301 I/AndroidRuntime( 6334): Leaving lock profiling enabled
+12-13 20:02:33.358 D/nativeloader( 6334): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:33.382 W/libc    ( 6334): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:33.382 W/libc    ( 6334): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:33.382 W/libc    ( 6334): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:33.383 D/AndroidRuntime( 6334): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:34.413 D/AndroidRuntime( 6334): Shutting down VM
+12-13 20:02:38.320 D/AndroidRuntime( 6351): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:38.323 I/AndroidRuntime( 6351): Using default boot image
+12-13 20:02:38.323 I/AndroidRuntime( 6351): Leaving lock profiling enabled
+12-13 20:02:38.380 D/nativeloader( 6351): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:38.404 W/libc    ( 6351): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:38.404 W/libc    ( 6351): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:38.404 W/libc    ( 6351): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:38.405 D/AndroidRuntime( 6351): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:39.428 D/AndroidRuntime( 6351): Shutting down VM
+12-13 20:02:43.328 D/AndroidRuntime( 6368): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:43.331 I/AndroidRuntime( 6368): Using default boot image
+12-13 20:02:43.331 I/AndroidRuntime( 6368): Leaving lock profiling enabled
+12-13 20:02:43.386 D/nativeloader( 6368): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:43.410 W/libc    ( 6368): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:43.410 W/libc    ( 6368): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:43.410 W/libc    ( 6368): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:43.411 D/AndroidRuntime( 6368): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:44.429 D/AndroidRuntime( 6368): Shutting down VM
+12-13 20:02:48.337 D/AndroidRuntime( 6385): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:48.340 I/AndroidRuntime( 6385): Using default boot image
+12-13 20:02:48.340 I/AndroidRuntime( 6385): Leaving lock profiling enabled
+12-13 20:02:48.397 D/nativeloader( 6385): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:48.423 W/libc    ( 6385): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:48.423 W/libc    ( 6385): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:48.423 W/libc    ( 6385): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:48.424 D/AndroidRuntime( 6385): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:49.450 D/AndroidRuntime( 6385): Shutting down VM
+12-13 20:02:53.349 D/AndroidRuntime( 6402): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:02:53.352 I/AndroidRuntime( 6402): Using default boot image
+12-13 20:02:53.352 I/AndroidRuntime( 6402): Leaving lock profiling enabled
+12-13 20:02:53.407 D/nativeloader( 6402): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:02:53.432 W/libc    ( 6402): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:02:53.432 W/libc    ( 6402): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:02:53.432 W/libc    ( 6402): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:02:53.433 D/AndroidRuntime( 6402): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:02:54.460 D/AndroidRuntime( 6402): Shutting down VM
+12-13 20:02:58.569 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@ca84177 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=274235 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a051e4} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{78e864d com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:02:58.569 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:02:58.581 I/ActivityManager(  524): Start proc 6436:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:02:58.713 D/nativeloader( 6436): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:02:58.734 V/GraphicsEnvironment( 6436): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:02:58.734 V/GraphicsEnvironment( 6436): com.resolute.browser is not listed in per-application setting
+12-13 20:02:58.736 I/cr_SplitCompatApp( 6436): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:02:58.751 I/cr_CommandLine( 6436): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:02:58.766 I/cr_LibraryLoader( 6436): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:02:58.766 I/cr_Linker( 6436): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:02:58.804 F/libc    ( 6436): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6436 (esolute.browser), pid 6436 (esolute.browser)
+12-13 20:02:58.935 F/DEBUG   ( 6459): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:02:58.935 F/DEBUG   ( 6459): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:02:58.935 F/DEBUG   ( 6459): Revision: '0'
+12-13 20:02:58.935 F/DEBUG   ( 6459): ABI: 'x86_64'
+12-13 20:02:58.935 F/DEBUG   ( 6459): Timestamp: 2026-12-13 20:02:58.831943278+0000
+12-13 20:02:58.935 F/DEBUG   ( 6459): Process uptime: 1s
+12-13 20:02:58.935 F/DEBUG   ( 6459): Cmdline: com.resolute.browser
+12-13 20:02:58.935 F/DEBUG   ( 6459): pid: 6436, tid: 6436, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:02:58.935 F/DEBUG   ( 6459): uid: 10192
+12-13 20:02:58.935 F/DEBUG   ( 6459): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:02:58.935 F/DEBUG   ( 6459):     rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:02:58.935 F/DEBUG   ( 6459):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:02:58.935 F/DEBUG   ( 6459):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:02:58.935 F/DEBUG   ( 6459):     rdi 0000000000001924  rsi 0000000000001924
+12-13 20:02:58.935 F/DEBUG   ( 6459):     rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:02:58.935 F/DEBUG   ( 6459): 2 total frames
+12-13 20:02:58.935 F/DEBUG   ( 6459): backtrace:
+12-13 20:02:58.935 F/DEBUG   ( 6459):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:02:58.935 F/DEBUG   ( 6459):       #01 pc 000000000030f02c  <anonymous:756cd2069000>
+12-13 20:02:58.945 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:02:58.948 I/ActivityManager(  524): Showing crash dialog for package com.resolute.browser u0
+12-13 20:02:58.964 I/ActivityManager(  524): Process com.resolute.browser (pid 6436) has died: fg  TOP 
+12-13 20:02:58.977 W/ActivityManager(  524): Ignoring remove of inactive process: ProcessRecord{3236b83 0:com.resolute.browser/u0a192}
+12-13 20:02:58.981 W/InputManager-JNI(  524): Input channel object '99884c1 Application Error: com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 20:02:58.983 V/WindowManager(  524): Sent Transition #12 createdAt=12-13 20:02:58.560 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=11 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=274235 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{992e684 Task{20efa3d #11 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{3e08e6d com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:02:59.446 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{82b5f94 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:04:02.788 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 20:04:02.789 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 20:04:56.169 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.169 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.185 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.190 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.190 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.190 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.230 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.300 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.827 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.828 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.854 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.912 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:56.937 W/libc    ( 1048): Access denied finding property "ro.vendor.aware_available"
+12-13 20:04:58.878 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@8635002 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=394544 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@835dd13} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{7fd1b50 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:04:58.878 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:04:58.885 I/ActivityManager(  524): Start proc 6891:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:04:59.003 D/nativeloader( 6891): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:04:59.015 V/GraphicsEnvironment( 6891): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:04:59.015 V/GraphicsEnvironment( 6891): com.resolute.browser is not listed in per-application setting
+12-13 20:04:59.017 I/cr_SplitCompatApp( 6891): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:04:59.019 I/cr_CommandLine( 6891): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:04:59.031 I/cr_LibraryLoader( 6891): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:04:59.031 I/cr_Linker( 6891): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:04:59.070 F/libc    ( 6891): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 6891 (esolute.browser), pid 6891 (esolute.browser)
+12-13 20:04:59.200 F/DEBUG   ( 6917): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:04:59.200 F/DEBUG   ( 6917): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:04:59.200 F/DEBUG   ( 6917): Revision: '0'
+12-13 20:04:59.200 F/DEBUG   ( 6917): ABI: 'x86_64'
+12-13 20:04:59.200 F/DEBUG   ( 6917): Timestamp: 2026-12-13 20:04:59.096181757+0000
+12-13 20:04:59.200 F/DEBUG   ( 6917): Process uptime: 1s
+12-13 20:04:59.200 F/DEBUG   ( 6917): Cmdline: com.resolute.browser
+12-13 20:04:59.200 F/DEBUG   ( 6917): pid: 6891, tid: 6891, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:04:59.200 F/DEBUG   ( 6917): uid: 10192
+12-13 20:04:59.200 F/DEBUG   ( 6917): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:04:59.200 F/DEBUG   ( 6917):     rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:04:59.200 F/DEBUG   ( 6917):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:04:59.200 F/DEBUG   ( 6917):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:04:59.200 F/DEBUG   ( 6917):     rdi 0000000000001aeb  rsi 0000000000001aeb
+12-13 20:04:59.200 F/DEBUG   ( 6917):     rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:04:59.200 F/DEBUG   ( 6917): 2 total frames
+12-13 20:04:59.200 F/DEBUG   ( 6917): backtrace:
+12-13 20:04:59.200 F/DEBUG   ( 6917):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:04:59.200 F/DEBUG   ( 6917):       #01 pc 000000000030ee2c  <anonymous:756cd2069000>
+12-13 20:04:59.210 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:04:59.223 I/ActivityManager(  524): Process com.resolute.browser (pid 6891) has died: fg  TOP 
+12-13 20:04:59.237 V/WindowManager(  524): Sent Transition #13 createdAt=12-13 20:04:58.872 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=12 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://chromewebstore.google.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=394544 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{1fb75e6 Task{af33e29 #12 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{be17727 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:04:59.711 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{21fcfb0 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:07:53.222 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@efad4d0 TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=568889 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@6842cc9} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{8627fce com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:07:53.223 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:07:53.234 I/ActivityManager(  524): Start proc 7011:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:07:53.355 D/nativeloader( 7011): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:07:53.365 V/GraphicsEnvironment( 7011): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:07:53.365 V/GraphicsEnvironment( 7011): com.resolute.browser is not listed in per-application setting
+12-13 20:07:53.367 I/cr_SplitCompatApp( 7011): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:07:53.370 I/cr_CommandLine( 7011): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:07:53.382 I/cr_LibraryLoader( 7011): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:07:53.382 I/cr_Linker( 7011): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:07:53.421 F/libc    ( 7011): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7011 (esolute.browser), pid 7011 (esolute.browser)
+12-13 20:07:53.551 F/DEBUG   ( 7037): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:07:53.551 F/DEBUG   ( 7037): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:07:53.551 F/DEBUG   ( 7037): Revision: '0'
+12-13 20:07:53.551 F/DEBUG   ( 7037): ABI: 'x86_64'
+12-13 20:07:53.551 F/DEBUG   ( 7037): Timestamp: 2026-12-13 20:07:53.447599512+0000
+12-13 20:07:53.551 F/DEBUG   ( 7037): Process uptime: 2s
+12-13 20:07:53.551 F/DEBUG   ( 7037): Cmdline: com.resolute.browser
+12-13 20:07:53.551 F/DEBUG   ( 7037): pid: 7011, tid: 7011, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:07:53.551 F/DEBUG   ( 7037): uid: 10192
+12-13 20:07:53.551 F/DEBUG   ( 7037): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:07:53.551 F/DEBUG   ( 7037):     rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:07:53.551 F/DEBUG   ( 7037):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:07:53.551 F/DEBUG   ( 7037):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:07:53.551 F/DEBUG   ( 7037):     rdi 0000000000001b63  rsi 0000000000001b63
+12-13 20:07:53.551 F/DEBUG   ( 7037):     rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:07:53.551 F/DEBUG   ( 7037): 2 total frames
+12-13 20:07:53.551 F/DEBUG   ( 7037): backtrace:
+12-13 20:07:53.551 F/DEBUG   ( 7037):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:07:53.551 F/DEBUG   ( 7037):       #01 pc 000000000030ea9c  <anonymous:756cd2069000>
+12-13 20:07:53.561 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:07:53.580 I/ActivityManager(  524): Process com.resolute.browser (pid 7011) has died: fg  TOP 
+12-13 20:07:53.590 V/WindowManager(  524): Sent Transition #14 createdAt=12-13 20:07:53.219 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=13 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=568889 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{d55d8c2 Task{9d2d857 #13 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{da496d3 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:07:54.062 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{21dddd6 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:08:59.444 W/ActivityManager(  524): Scheduling restart of crashed service com.android.chrome/org.chromium.chrome.browser.customtabs.CustomTabsConnectionService in 1000ms for connection
+12-13 20:08:59.524 W/libc    ( 2964): Access denied finding property "persist.adb.tls_server.enable"
+12-13 20:08:59.524 W/libc    ( 2964): Access denied finding property "service.adb.tls.port"
+12-13 20:09:47.768 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@da06b4c TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=14 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=683434 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@6c70795} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{94bd0aa com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:09:47.769 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:09:47.782 I/ActivityManager(  524): Start proc 7090:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:09:47.903 D/nativeloader( 7090): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:09:47.911 V/GraphicsEnvironment( 7090): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:09:47.911 V/GraphicsEnvironment( 7090): com.resolute.browser is not listed in per-application setting
+12-13 20:09:47.914 I/cr_SplitCompatApp( 7090): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:09:47.917 I/cr_CommandLine( 7090): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:09:47.928 I/cr_LibraryLoader( 7090): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:09:47.928 I/cr_Linker( 7090): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:09:47.969 F/libc    ( 7090): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7090 (esolute.browser), pid 7090 (esolute.browser)
+12-13 20:09:48.096 F/DEBUG   ( 7115): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:09:48.096 F/DEBUG   ( 7115): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:09:48.096 F/DEBUG   ( 7115): Revision: '0'
+12-13 20:09:48.096 F/DEBUG   ( 7115): ABI: 'x86_64'
+12-13 20:09:48.096 F/DEBUG   ( 7115): Timestamp: 2026-12-13 20:09:47.994576944+0000
+12-13 20:09:48.096 F/DEBUG   ( 7115): Process uptime: 1s
+12-13 20:09:48.096 F/DEBUG   ( 7115): Cmdline: com.resolute.browser
+12-13 20:09:48.096 F/DEBUG   ( 7115): pid: 7090, tid: 7090, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:09:48.096 F/DEBUG   ( 7115): uid: 10192
+12-13 20:09:48.096 F/DEBUG   ( 7115): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:09:48.096 F/DEBUG   ( 7115):     rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:09:48.096 F/DEBUG   ( 7115):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:09:48.096 F/DEBUG   ( 7115):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:09:48.096 F/DEBUG   ( 7115):     rdi 0000000000001bb2  rsi 0000000000001bb2
+12-13 20:09:48.096 F/DEBUG   ( 7115):     rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:09:48.096 F/DEBUG   ( 7115): 2 total frames
+12-13 20:09:48.096 F/DEBUG   ( 7115): backtrace:
+12-13 20:09:48.096 F/DEBUG   ( 7115):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:09:48.096 F/DEBUG   ( 7115):       #01 pc 000000000030eb0c  <anonymous:756cd2069000>
+12-13 20:09:48.105 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:09:48.107 I/ActivityManager(  524): Showing crash dialog for package com.resolute.browser u0
+12-13 20:09:48.124 D/CoreBackPreview(  524): Window{50113c1 u0 Application Error: com.resolute.browser}: Setting back callback OnBackInvokedCallbackInfo{mCallback=android.window.WindowOnBackInvokedDispatcher$OnBackInvokedCallbackWrapper@e277fd8, mPriority=0, mIsAnimationCallback=false}
+12-13 20:09:48.131 I/ActivityManager(  524): Process com.resolute.browser (pid 7090) has died: fg  TOP 
+12-13 20:09:48.138 V/WindowManager(  524): Sent Transition #15 createdAt=12-13 20:09:47.763 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=14 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=683434 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{89cdda2 Task{66d545c #14 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{39dea33 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:09:48.461 D/CoreBackPreview(  524): Window{50113c1 u0 Application Error: com.resolute.browser}: Setting back callback null
+12-13 20:09:48.461 W/ActivityManager(  524): Ignoring remove of inactive process: ProcessRecord{5ab083a 0:com.resolute.browser/u0a192}
+12-13 20:09:48.462 W/InputManager-JNI(  524): Input channel object '50113c1 Application Error: com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 20:09:48.606 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{8662cf u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:12:15.077 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@2075e2a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=830743 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@a50141b} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{21af9b8 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:12:15.077 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:12:15.084 I/ActivityManager(  524): Start proc 7169:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:12:15.198 D/nativeloader( 7169): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:12:15.205 V/GraphicsEnvironment( 7169): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:12:15.205 V/GraphicsEnvironment( 7169): com.resolute.browser is not listed in per-application setting
+12-13 20:12:15.207 I/cr_SplitCompatApp( 7169): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:12:15.212 I/cr_CommandLine( 7169): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:12:15.222 I/cr_LibraryLoader( 7169): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:12:15.222 I/cr_Linker( 7169): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:12:15.265 F/libc    ( 7169): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7169 (esolute.browser), pid 7169 (esolute.browser)
+12-13 20:12:15.395 F/DEBUG   ( 7196): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:12:15.395 F/DEBUG   ( 7196): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:12:15.395 F/DEBUG   ( 7196): Revision: '0'
+12-13 20:12:15.395 F/DEBUG   ( 7196): ABI: 'x86_64'
+12-13 20:12:15.395 F/DEBUG   ( 7196): Timestamp: 2026-12-13 20:12:15.289584071+0000
+12-13 20:12:15.395 F/DEBUG   ( 7196): Process uptime: 1s
+12-13 20:12:15.395 F/DEBUG   ( 7196): Cmdline: com.resolute.browser
+12-13 20:12:15.395 F/DEBUG   ( 7196): pid: 7169, tid: 7169, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:12:15.395 F/DEBUG   ( 7196): uid: 10192
+12-13 20:12:15.395 F/DEBUG   ( 7196): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:12:15.395 F/DEBUG   ( 7196):     rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:12:15.395 F/DEBUG   ( 7196):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:12:15.395 F/DEBUG   ( 7196):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:12:15.395 F/DEBUG   ( 7196):     rdi 0000000000001c01  rsi 0000000000001c01
+12-13 20:12:15.395 F/DEBUG   ( 7196):     rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:12:15.395 F/DEBUG   ( 7196): 2 total frames
+12-13 20:12:15.395 F/DEBUG   ( 7196): backtrace:
+12-13 20:12:15.395 F/DEBUG   ( 7196):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:12:15.395 F/DEBUG   ( 7196):       #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+12-13 20:12:15.405 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:12:15.418 I/ActivityManager(  524): Process com.resolute.browser (pid 7169) has died: fg  TOP 
+12-13 20:12:15.435 V/WindowManager(  524): Sent Transition #16 createdAt=12-13 20:12:15.073 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=15 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://localhost:8765/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=830743 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{44c7f41 Task{45d3c61 #15 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{9e2ce6 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:12:15.906 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{bc683c8 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:13:45.401 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@5eb193a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=921067 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@3a599eb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{92a5348 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:13:45.401 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://example.com/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:13:45.414 I/ActivityManager(  524): Start proc 7235:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:13:45.534 D/nativeloader( 7235): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:13:45.542 V/GraphicsEnvironment( 7235): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:13:45.542 V/GraphicsEnvironment( 7235): com.resolute.browser is not listed in per-application setting
+12-13 20:13:45.545 I/cr_SplitCompatApp( 7235): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:13:45.548 I/cr_CommandLine( 7235): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:13:45.560 I/cr_LibraryLoader( 7235): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:13:45.560 I/cr_Linker( 7235): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:13:45.599 F/libc    ( 7235): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7235 (esolute.browser), pid 7235 (esolute.browser)
+12-13 20:13:45.727 F/DEBUG   ( 7259): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:13:45.727 F/DEBUG   ( 7259): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:13:45.727 F/DEBUG   ( 7259): Revision: '0'
+12-13 20:13:45.727 F/DEBUG   ( 7259): ABI: 'x86_64'
+12-13 20:13:45.727 F/DEBUG   ( 7259): Timestamp: 2026-12-13 20:13:45.623862618+0000
+12-13 20:13:45.727 F/DEBUG   ( 7259): Process uptime: 1s
+12-13 20:13:45.727 F/DEBUG   ( 7259): Cmdline: com.resolute.browser
+12-13 20:13:45.727 F/DEBUG   ( 7259): pid: 7235, tid: 7235, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:13:45.727 F/DEBUG   ( 7259): uid: 10192
+12-13 20:13:45.727 F/DEBUG   ( 7259): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:13:45.727 F/DEBUG   ( 7259):     rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:13:45.727 F/DEBUG   ( 7259):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:13:45.727 F/DEBUG   ( 7259):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:13:45.727 F/DEBUG   ( 7259):     rdi 0000000000001c43  rsi 0000000000001c43
+12-13 20:13:45.727 F/DEBUG   ( 7259):     rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:13:45.727 F/DEBUG   ( 7259): 2 total frames
+12-13 20:13:45.727 F/DEBUG   ( 7259): backtrace:
+12-13 20:13:45.727 F/DEBUG   ( 7259):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:13:45.727 F/DEBUG   ( 7259):       #01 pc 000000000030e9cc  <anonymous:756cd2069000>
+12-13 20:13:45.737 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:13:45.746 I/ActivityManager(  524): Showing crash dialog for package com.resolute.browser u0
+12-13 20:13:45.747 I/ActivityManager(  524): Process com.resolute.browser (pid 7235) has died: fg  TOP 
+12-13 20:13:45.766 V/WindowManager(  524): Sent Transition #17 createdAt=12-13 20:13:45.395 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=16 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=921067 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{9db73c4 Task{af7f8f7 #16 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{d4e32ad com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:13:45.767 W/ActivityManager(  524): Ignoring remove of inactive process: ProcessRecord{9a3c9cd 0:com.resolute.browser/u0a192}
+12-13 20:13:46.238 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{e569cf6 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:13:51.469 D/AndroidRuntime( 7274): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:13:51.472 I/AndroidRuntime( 7274): Using default boot image
+12-13 20:13:51.472 I/AndroidRuntime( 7274): Leaving lock profiling enabled
+12-13 20:13:51.524 D/nativeloader( 7274): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:13:51.546 W/libc    ( 7274): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:13:51.547 W/libc    ( 7274): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:13:51.547 W/libc    ( 7274): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:13:51.548 D/AndroidRuntime( 7274): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:13:52.578 D/AndroidRuntime( 7274): Shutting down VM
+12-13 20:14:01.920 D/AndroidRuntime( 7316): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:01.925 I/AndroidRuntime( 7316): Using default boot image
+12-13 20:14:01.925 I/AndroidRuntime( 7316): Leaving lock profiling enabled
+12-13 20:14:01.992 D/nativeloader( 7316): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:02.015 W/libc    ( 7316): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:02.015 W/libc    ( 7316): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:02.015 W/libc    ( 7316): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:02.016 D/AndroidRuntime( 7316): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:03.044 D/AndroidRuntime( 7316): Shutting down VM
+12-13 20:14:03.920 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@498804a TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=939586 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f415bbb} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{66938d8 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:14:03.921 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=https://example.com/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:14:03.932 I/ActivityManager(  524): Start proc 7347:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:14:03.987 D/AndroidRuntime( 7348): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:03.990 I/AndroidRuntime( 7348): Using default boot image
+12-13 20:14:03.990 I/AndroidRuntime( 7348): Leaving lock profiling enabled
+12-13 20:14:04.049 D/nativeloader( 7347): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:14:04.055 D/nativeloader( 7348): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:04.056 V/GraphicsEnvironment( 7347): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:14:04.056 V/GraphicsEnvironment( 7347): com.resolute.browser is not listed in per-application setting
+12-13 20:14:04.061 I/cr_SplitCompatApp( 7347): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:14:04.064 I/cr_CommandLine( 7347): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:14:04.079 I/cr_LibraryLoader( 7347): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:14:04.079 I/cr_Linker( 7347): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:14:04.085 W/libc    ( 7348): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:04.086 W/libc    ( 7348): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:04.086 W/libc    ( 7348): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:04.086 D/AndroidRuntime( 7348): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:04.123 F/libc    ( 7347): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7347 (esolute.browser), pid 7347 (esolute.browser)
+12-13 20:14:04.254 F/DEBUG   ( 7387): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:14:04.254 F/DEBUG   ( 7387): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:14:04.254 F/DEBUG   ( 7387): Revision: '0'
+12-13 20:14:04.254 F/DEBUG   ( 7387): ABI: 'x86_64'
+12-13 20:14:04.254 F/DEBUG   ( 7387): Timestamp: 2026-12-13 20:14:04.150349086+0000
+12-13 20:14:04.254 F/DEBUG   ( 7387): Process uptime: 1s
+12-13 20:14:04.254 F/DEBUG   ( 7387): Cmdline: com.resolute.browser
+12-13 20:14:04.254 F/DEBUG   ( 7387): pid: 7347, tid: 7347, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:14:04.254 F/DEBUG   ( 7387): uid: 10192
+12-13 20:14:04.254 F/DEBUG   ( 7387): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:14:04.254 F/DEBUG   ( 7387):     rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:14:04.254 F/DEBUG   ( 7387):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:14:04.254 F/DEBUG   ( 7387):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:14:04.254 F/DEBUG   ( 7387):     rdi 0000000000001cb3  rsi 0000000000001cb3
+12-13 20:14:04.254 F/DEBUG   ( 7387):     rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:14:04.254 F/DEBUG   ( 7387): 2 total frames
+12-13 20:14:04.254 F/DEBUG   ( 7387): backtrace:
+12-13 20:14:04.254 F/DEBUG   ( 7387):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:14:04.254 F/DEBUG   ( 7387):       #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+12-13 20:14:04.265 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:14:04.286 I/ActivityManager(  524): Process com.resolute.browser (pid 7347) has died: fg  TOP 
+12-13 20:14:04.300 V/WindowManager(  524): Sent Transition #18 createdAt=12-13 20:14:03.916 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=17 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=https://example.com/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=939586 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{de60f3 Task{e0c94e4 #17 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{f2b81b0 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:14:04.766 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{4dfb077 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:14:05.321 D/AndroidRuntime( 7348): Shutting down VM
+12-13 20:14:09.217 D/AndroidRuntime( 7406): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:09.220 I/AndroidRuntime( 7406): Using default boot image
+12-13 20:14:09.220 I/AndroidRuntime( 7406): Leaving lock profiling enabled
+12-13 20:14:09.271 D/nativeloader( 7406): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:09.293 W/libc    ( 7406): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:09.293 W/libc    ( 7406): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:09.293 W/libc    ( 7406): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:09.294 D/AndroidRuntime( 7406): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:10.323 D/AndroidRuntime( 7406): Shutting down VM
+12-13 20:14:14.213 D/AndroidRuntime( 7425): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:14.216 I/AndroidRuntime( 7425): Using default boot image
+12-13 20:14:14.216 I/AndroidRuntime( 7425): Leaving lock profiling enabled
+12-13 20:14:14.269 D/nativeloader( 7425): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:14.291 W/libc    ( 7425): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:14.291 W/libc    ( 7425): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:14.291 W/libc    ( 7425): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:14.292 D/AndroidRuntime( 7425): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:15.313 D/AndroidRuntime( 7425): Shutting down VM
+12-13 20:14:19.209 D/AndroidRuntime( 7442): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:19.212 I/AndroidRuntime( 7442): Using default boot image
+12-13 20:14:19.212 I/AndroidRuntime( 7442): Leaving lock profiling enabled
+12-13 20:14:19.265 D/nativeloader( 7442): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:19.287 W/libc    ( 7442): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:19.287 W/libc    ( 7442): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:19.287 W/libc    ( 7442): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:19.288 D/AndroidRuntime( 7442): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:20.315 D/AndroidRuntime( 7442): Shutting down VM
+12-13 20:14:24.203 D/AndroidRuntime( 7460): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:24.206 I/AndroidRuntime( 7460): Using default boot image
+12-13 20:14:24.206 I/AndroidRuntime( 7460): Leaving lock profiling enabled
+12-13 20:14:24.258 D/nativeloader( 7460): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:24.284 W/libc    ( 7460): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:24.284 W/libc    ( 7460): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:24.284 W/libc    ( 7460): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:24.285 D/AndroidRuntime( 7460): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:25.311 D/AndroidRuntime( 7460): Shutting down VM
+12-13 20:14:29.201 D/AndroidRuntime( 7478): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:29.204 I/AndroidRuntime( 7478): Using default boot image
+12-13 20:14:29.204 I/AndroidRuntime( 7478): Leaving lock profiling enabled
+12-13 20:14:29.256 D/nativeloader( 7478): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:29.278 W/libc    ( 7478): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:29.278 W/libc    ( 7478): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:29.279 W/libc    ( 7478): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:29.279 D/AndroidRuntime( 7478): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:30.306 D/AndroidRuntime( 7478): Shutting down VM
+12-13 20:14:34.205 D/AndroidRuntime( 7495): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:34.207 I/AndroidRuntime( 7495): Using default boot image
+12-13 20:14:34.207 I/AndroidRuntime( 7495): Leaving lock profiling enabled
+12-13 20:14:34.260 D/nativeloader( 7495): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:34.287 W/libc    ( 7495): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:34.288 W/libc    ( 7495): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:34.288 W/libc    ( 7495): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:34.289 D/AndroidRuntime( 7495): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:35.309 D/AndroidRuntime( 7495): Shutting down VM
+12-13 20:14:39.199 D/AndroidRuntime( 7512): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:39.202 I/AndroidRuntime( 7512): Using default boot image
+12-13 20:14:39.202 I/AndroidRuntime( 7512): Leaving lock profiling enabled
+12-13 20:14:39.254 D/nativeloader( 7512): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:39.276 W/libc    ( 7512): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:39.276 W/libc    ( 7512): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:39.277 W/libc    ( 7512): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:39.277 D/AndroidRuntime( 7512): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:40.300 D/AndroidRuntime( 7512): Shutting down VM
+12-13 20:14:44.190 D/AndroidRuntime( 7531): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:44.193 I/AndroidRuntime( 7531): Using default boot image
+12-13 20:14:44.193 I/AndroidRuntime( 7531): Leaving lock profiling enabled
+12-13 20:14:44.245 D/nativeloader( 7531): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:44.272 W/libc    ( 7531): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:44.273 W/libc    ( 7531): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:44.273 W/libc    ( 7531): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:44.274 D/AndroidRuntime( 7531): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:45.293 D/AndroidRuntime( 7531): Shutting down VM
+12-13 20:14:49.185 D/AndroidRuntime( 7548): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:49.188 I/AndroidRuntime( 7548): Using default boot image
+12-13 20:14:49.188 I/AndroidRuntime( 7548): Leaving lock profiling enabled
+12-13 20:14:49.241 D/nativeloader( 7548): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:49.263 W/libc    ( 7548): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:49.264 W/libc    ( 7548): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:49.264 W/libc    ( 7548): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:49.265 D/AndroidRuntime( 7548): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:50.291 D/AndroidRuntime( 7548): Shutting down VM
+12-13 20:14:54.181 D/AndroidRuntime( 7565): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:54.184 I/AndroidRuntime( 7565): Using default boot image
+12-13 20:14:54.184 I/AndroidRuntime( 7565): Leaving lock profiling enabled
+12-13 20:14:54.237 D/nativeloader( 7565): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:54.259 W/libc    ( 7565): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:54.259 W/libc    ( 7565): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:54.259 W/libc    ( 7565): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:54.260 D/AndroidRuntime( 7565): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:14:55.279 D/AndroidRuntime( 7565): Shutting down VM
+12-13 20:14:59.167 D/AndroidRuntime( 7583): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:14:59.170 I/AndroidRuntime( 7583): Using default boot image
+12-13 20:14:59.170 I/AndroidRuntime( 7583): Leaving lock profiling enabled
+12-13 20:14:59.221 D/nativeloader( 7583): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:14:59.243 W/libc    ( 7583): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:14:59.243 W/libc    ( 7583): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:14:59.243 W/libc    ( 7583): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:14:59.244 D/AndroidRuntime( 7583): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:00.273 D/AndroidRuntime( 7583): Shutting down VM
+12-13 20:15:04.166 D/AndroidRuntime( 7600): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:04.169 I/AndroidRuntime( 7600): Using default boot image
+12-13 20:15:04.169 I/AndroidRuntime( 7600): Leaving lock profiling enabled
+12-13 20:15:04.221 D/nativeloader( 7600): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:04.242 W/libc    ( 7600): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:04.242 W/libc    ( 7600): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:04.243 W/libc    ( 7600): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:04.243 D/AndroidRuntime( 7600): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:05.261 D/AndroidRuntime( 7600): Shutting down VM
+12-13 20:15:09.150 D/AndroidRuntime( 7619): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:09.154 I/AndroidRuntime( 7619): Using default boot image
+12-13 20:15:09.154 I/AndroidRuntime( 7619): Leaving lock profiling enabled
+12-13 20:15:09.206 D/nativeloader( 7619): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:09.228 W/libc    ( 7619): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:09.228 W/libc    ( 7619): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:09.228 W/libc    ( 7619): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:09.228 D/AndroidRuntime( 7619): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:10.255 D/AndroidRuntime( 7619): Shutting down VM
+12-13 20:15:14.149 D/AndroidRuntime( 7637): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:14.152 I/AndroidRuntime( 7637): Using default boot image
+12-13 20:15:14.152 I/AndroidRuntime( 7637): Leaving lock profiling enabled
+12-13 20:15:14.203 D/nativeloader( 7637): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:14.227 W/libc    ( 7637): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:14.227 W/libc    ( 7637): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:14.227 W/libc    ( 7637): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:14.228 D/AndroidRuntime( 7637): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:15.253 D/AndroidRuntime( 7637): Shutting down VM
+12-13 20:15:19.140 D/AndroidRuntime( 7655): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:19.143 I/AndroidRuntime( 7655): Using default boot image
+12-13 20:15:19.143 I/AndroidRuntime( 7655): Leaving lock profiling enabled
+12-13 20:15:19.194 D/nativeloader( 7655): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:19.215 W/libc    ( 7655): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:19.215 W/libc    ( 7655): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:19.216 W/libc    ( 7655): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:19.216 D/AndroidRuntime( 7655): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:20.239 D/AndroidRuntime( 7655): Shutting down VM
+12-13 20:15:24.134 D/AndroidRuntime( 7672): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:24.137 I/AndroidRuntime( 7672): Using default boot image
+12-13 20:15:24.137 I/AndroidRuntime( 7672): Leaving lock profiling enabled
+12-13 20:15:24.190 D/nativeloader( 7672): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:24.212 W/libc    ( 7672): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:24.212 W/libc    ( 7672): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:24.212 W/libc    ( 7672): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:24.213 D/AndroidRuntime( 7672): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:25.241 D/AndroidRuntime( 7672): Shutting down VM
+12-13 20:15:29.129 D/AndroidRuntime( 7691): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:29.132 I/AndroidRuntime( 7691): Using default boot image
+12-13 20:15:29.132 I/AndroidRuntime( 7691): Leaving lock profiling enabled
+12-13 20:15:29.184 D/nativeloader( 7691): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:29.205 W/libc    ( 7691): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:29.206 W/libc    ( 7691): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:29.206 W/libc    ( 7691): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:29.207 D/AndroidRuntime( 7691): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:30.225 D/AndroidRuntime( 7691): Shutting down VM
+12-13 20:15:34.114 D/AndroidRuntime( 7710): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:34.117 I/AndroidRuntime( 7710): Using default boot image
+12-13 20:15:34.117 I/AndroidRuntime( 7710): Leaving lock profiling enabled
+12-13 20:15:34.168 D/nativeloader( 7710): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:34.189 W/libc    ( 7710): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:34.189 W/libc    ( 7710): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:34.189 W/libc    ( 7710): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:34.190 D/AndroidRuntime( 7710): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:35.216 D/AndroidRuntime( 7710): Shutting down VM
+12-13 20:15:39.107 D/AndroidRuntime( 7728): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:15:39.110 I/AndroidRuntime( 7728): Using default boot image
+12-13 20:15:39.110 I/AndroidRuntime( 7728): Leaving lock profiling enabled
+12-13 20:15:39.163 D/nativeloader( 7728): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:15:39.185 W/libc    ( 7728): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:15:39.185 W/libc    ( 7728): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:15:39.185 W/libc    ( 7728): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:15:39.186 D/AndroidRuntime( 7728): Calling main entry com.android.commands.uiautomator.Launcher
+12-13 20:15:40.209 D/AndroidRuntime( 7728): Shutting down VM
+12-13 20:15:47.312 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@916bb7b TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://scam-test.resolute.invalid/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=1042978 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@7ef7d98} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{4ccf9f1 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:15:47.313 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.VIEW dat=http://scam-test.resolute.invalid/... flg=0x10000000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} with LAUNCH_MULTIPLE from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:15:47.320 I/ActivityManager(  524): Start proc 7759:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}
+12-13 20:15:47.447 D/nativeloader( 7759): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:15:47.453 V/GraphicsEnvironment( 7759): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:15:47.453 V/GraphicsEnvironment( 7759): com.resolute.browser is not listed in per-application setting
+12-13 20:15:47.455 I/cr_SplitCompatApp( 7759): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:15:47.485 I/cr_CommandLine( 7759): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:15:47.521 I/cr_LibraryLoader( 7759): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:15:47.523 I/cr_Linker( 7759): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:15:47.578 F/libc    ( 7759): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7759 (esolute.browser), pid 7759 (esolute.browser)
+12-13 20:15:47.706 F/DEBUG   ( 7786): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:15:47.706 F/DEBUG   ( 7786): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:15:47.706 F/DEBUG   ( 7786): Revision: '0'
+12-13 20:15:47.707 F/DEBUG   ( 7786): ABI: 'x86_64'
+12-13 20:15:47.707 F/DEBUG   ( 7786): Timestamp: 2026-12-13 20:15:47.601481635+0000
+12-13 20:15:47.707 F/DEBUG   ( 7786): Process uptime: 2s
+12-13 20:15:47.707 F/DEBUG   ( 7786): Cmdline: com.resolute.browser
+12-13 20:15:47.707 F/DEBUG   ( 7786): pid: 7759, tid: 7759, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:15:47.707 F/DEBUG   ( 7786): uid: 10192
+12-13 20:15:47.707 F/DEBUG   ( 7786): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:15:47.707 F/DEBUG   ( 7786):     rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:15:47.707 F/DEBUG   ( 7786):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:15:47.707 F/DEBUG   ( 7786):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:15:47.707 F/DEBUG   ( 7786):     rdi 0000000000001e4f  rsi 0000000000001e4f
+12-13 20:15:47.707 F/DEBUG   ( 7786):     rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:15:47.707 F/DEBUG   ( 7786): 2 total frames
+12-13 20:15:47.707 F/DEBUG   ( 7786): backtrace:
+12-13 20:15:47.707 F/DEBUG   ( 7786):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:15:47.707 F/DEBUG   ( 7786):       #01 pc 000000000030eb9c  <anonymous:756cd2069000>
+12-13 20:15:47.716 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher
+12-13 20:15:47.719 I/ActivityManager(  524): Showing crash dialog for package com.resolute.browser u0
+12-13 20:15:47.736 I/ActivityManager(  524): Process com.resolute.browser (pid 7759) has died: fg  TOP 
+12-13 20:15:47.736 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity
+12-13 20:15:47.740 V/WindowManager(  524): Sent Transition #19 createdAt=12-13 20:15:47.304 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=18 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.VIEW dat=http://scam-test.resolute.invalid/... flg=0x10800000 pkg=com.resolute.browser cmp=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.document.ChromeLauncherActivity} numActivities=1 lastActiveTime=1042978 supportsMultiWindow=true resizeMode=1 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{838bcbc Task{944e91e #18 type=standard I=com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{f11d445 com.google.android.apps.chrome.IntentDispatcher} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:15:47.745 W/InputManager-JNI(  524): Input channel object '1b741b7 Application Error: com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 20:15:47.753 W/ActivityManager(  524): Ignoring remove of inactive process: ProcessRecord{657bfcc 0:com.resolute.browser/u0a192}
+12-13 20:15:48.216 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{1542959 u0 com.resolute.browser/com.google.android.apps.chrome.IntentDispatcher t-1 f}}
+12-13 20:16:50.093 I/ActivityManager(  524): Force stopping com.resolute.browser appid=10192 user=0: from pid 7893
+12-13 20:16:50.102 D/CarrierSvcBindHelper( 1047): onHandleForceStop: [com.resolute.browser]
+12-13 20:16:52.160 D/AndroidRuntime( 7896): >>>>>> START com.android.internal.os.RuntimeInit uid 2000 <<<<<<
+12-13 20:16:52.163 I/AndroidRuntime( 7896): Using default boot image
+12-13 20:16:52.163 I/AndroidRuntime( 7896): Leaving lock profiling enabled
+12-13 20:16:52.219 D/nativeloader( 7896): InitDefaultPublicLibraries for_preload=1: libandroid.so:libaaudio.so:libamidi.so:libbinder_ndk.so:libc.so:libcamera2ndk.so:libdl.so:libEGL.so:libGLESv1_CM.so:libGLESv2.so:libGLESv3.so:libicu.so:libicui18n.so:libicuuc.so:libjnigraphics.so:liblog.so:libmediandk.so:libm.so:libnativehelper.so:libnativewindow.so:libOpenMAXAL.so:libOpenSLES.so:libRS.so:libstdc++.so:libsync.so:libvulkan.so:libwebviewchromium_plat_support.so:libz.so
+12-13 20:16:52.240 W/libc    ( 7896): Access denied finding property "ro.product.name_for_attestation"
+12-13 20:16:52.241 W/libc    ( 7896): Access denied finding property "ro.product.brand_for_attestation"
+12-13 20:16:52.241 W/libc    ( 7896): Access denied finding property "ro.product.model_for_attestation"
+12-13 20:16:52.242 D/AndroidRuntime( 7896): Calling main entry com.android.commands.monkey.Monkey
+12-13 20:16:52.242 W/Monkey  ( 7896): args: [-p, com.resolute.browser, -c, android.intent.category.LAUNCHER, 1]
+12-13 20:16:52.243 W/Monkey  ( 7896):  arg: "com.resolute.browser"
+12-13 20:16:52.243 W/Monkey  ( 7896): data="com.resolute.browser"
+12-13 20:16:52.261 V/WindowManagerShell(  840): Transition requested: android.os.BinderProxy@9affedf TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=19 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.Main} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=1107927 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{android.window.IWindowContainerToken$Stub$Proxy@f11a72c} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{37bc5f5 com.google.android.apps.chrome.Main} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:16:52.261 I/ActivityTaskManager(  524): START u0 {act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main} with LAUNCH_SINGLE_INSTANCE_PER_TASK from uid 2000 (BAL_ALLOW_PERMISSION) result code=0
+12-13 20:16:52.266 I/ActivityManager(  524): Start proc 7909:com.resolute.browser/u0a192 for next-top-activity {com.resolute.browser/com.google.android.apps.chrome.Main}
+12-13 20:16:52.297 I/AndroidRuntime( 7896): VM exiting with result code 0.
+12-13 20:16:52.314 V/WindowManager(  524): Sent Transition #22 createdAt=12-13 20:16:52.256 via request=TransitionRequestInfo { type = OPEN, triggerTask = TaskInfo{userId=0 taskId=19 displayId=0 isRunning=true baseIntent=Intent { act=android.intent.action.MAIN cat=[android.intent.category.LAUNCHER] flg=0x10200000 cmp=com.resolute.browser/com.google.android.apps.chrome.Main } baseActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} topActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} origActivity=ComponentInfo{com.resolute.browser/com.google.android.apps.chrome.Main} realActivity=ComponentInfo{com.resolute.browser/org.chromium.chrome.browser.ChromeTabbedActivity} numActivities=1 lastActiveTime=1107927 supportsMultiWindow=true resizeMode=2 isResizeable=true minWidth=-1 minHeight=-1 defaultMinSize=220 token=WCT{RemoteToken{a1cd09b Task{c14a0fa #19 type=standard A=10192:com.resolute.browser}}} topActivityType=1 pictureInPictureParams=null shouldDockBigOverlays=false launchIntoPipHostTaskId=-1 lastParentTaskIdBeforePip=-1 displayCutoutSafeInsets=null topActivityInfo=ActivityInfo{8b63c38 com.google.android.apps.chrome.Main} launchCookies=[] positionInParent=Point(0, 0) parentTaskId=-1 isFocused=false isVisible=false isVisibleRequested=false isSleeping=false topActivityInSizeCompat=false topActivityEligibleForLetterboxEducation= false topActivityLetterboxed= false isFromDoubleTap= false topActivityLetterboxVerticalPosition= -1 topActivityLetterboxHorizontalPosition= -1 topActivityLetterboxWidth=-1 topActivityLetterboxHeight=-1 locusId=null displayAreaFeatureId=1 cameraCompatControlState=hidden}, remoteTransition = null, displayChange = null }
+12-13 20:16:52.315 V/WindowManager(  524):     info={id=22 t=OPEN f=0x0 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{a1cd09b Task{c14a0fa #19 type=standard A=10192:com.resolute.browser}}} m=OPEN f=NONE leash=Surface(name=Task=19)/@0x96ca395 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{fadc043 Task{ac7eed2 #1 type=home}}} m=TO_BACK f=SHOW_WALLPAPER leash=Surface(name=Task=1)/@0xda1dc5e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-13 20:16:52.397 D/nativeloader( 7909): Configuring clns-6 for other apk /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk. target_sdk_version=37, uses_libraries=, library_path=/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/lib/arm64:/data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk!/lib/arm64-v8a, permitted_path=/data:/mnt/expand:/data/user/0/com.resolute.browser
+12-13 20:16:52.404 V/GraphicsEnvironment( 7909): ANGLE GameManagerService for com.resolute.browser: false
+12-13 20:16:52.404 V/GraphicsEnvironment( 7909): com.resolute.browser is not listed in per-application setting
+12-13 20:16:52.405 I/cr_SplitCompatApp( 7909): version=160.0.8195.35 (815401899) minSdkVersion=29 processName=com.resolute.browser isIsolatedProcess=false splits=<none>
+12-13 20:16:52.408 I/cr_CommandLine( 7909): COMMAND-LINE FLAGS: [_, --no-default-browser-check, --no-first-run, --force-renderer-accessibility, --disable-features=SigninPromo] (from /data/local/tmp/chrome-command-line)
+12-13 20:16:52.418 I/cr_LibraryLoader( 7909): Loading chrome from within /data/app/~~zyabxjoMqDZzkiu-sSKnlg==/com.resolute.browser-BKhLVUGKpVV7lmaVTirxoQ==/base.apk
+12-13 20:16:52.418 I/cr_Linker( 7909): loadLibraryImplLocked: chrome, relroMode=2
+12-13 20:16:52.452 F/libc    ( 7909): Fatal signal 4 (SIGILL), code -6 (SI_TKILL) in tid 7909 (esolute.browser), pid 7909 (esolute.browser)
+12-13 20:16:52.581 F/DEBUG   ( 7935): *** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+12-13 20:16:52.581 F/DEBUG   ( 7935): Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+12-13 20:16:52.581 F/DEBUG   ( 7935): Revision: '0'
+12-13 20:16:52.581 F/DEBUG   ( 7935): ABI: 'x86_64'
+12-13 20:16:52.581 F/DEBUG   ( 7935): Timestamp: 2026-12-13 20:16:52.476225565+0000
+12-13 20:16:52.581 F/DEBUG   ( 7935): Process uptime: 2s
+12-13 20:16:52.581 F/DEBUG   ( 7935): Cmdline: com.resolute.browser
+12-13 20:16:52.581 F/DEBUG   ( 7935): pid: 7909, tid: 7909, name: esolute.browser  >>> com.resolute.browser <<<
+12-13 20:16:52.581 F/DEBUG   ( 7935): uid: 10192
+12-13 20:16:52.581 F/DEBUG   ( 7935): signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+12-13 20:16:52.581 F/DEBUG   ( 7935):     rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+12-13 20:16:52.581 F/DEBUG   ( 7935):     r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+12-13 20:16:52.581 F/DEBUG   ( 7935):     r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+12-13 20:16:52.581 F/DEBUG   ( 7935):     rdi 0000000000001ee5  rsi 0000000000001ee5
+12-13 20:16:52.581 F/DEBUG   ( 7935):     rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+12-13 20:16:52.581 F/DEBUG   ( 7935): 2 total frames
+12-13 20:16:52.581 F/DEBUG   ( 7935): backtrace:
+12-13 20:16:52.581 F/DEBUG   ( 7935):       #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+12-13 20:16:52.581 F/DEBUG   ( 7935):       #01 pc 000000000030ee5c  <anonymous:756cd2069000>
+12-13 20:16:52.590 W/ActivityTaskManager(  524):   Force finishing activity com.resolute.browser/com.google.android.apps.chrome.Main
+12-13 20:16:52.606 I/ActivityManager(  524): Process com.resolute.browser (pid 7909) has died: fg  TOP 
+12-13 20:16:52.649 V/WindowManager(  524):     info={id=23 t=CLOSE f=0x10 trk=0 r=[0@Point(0, 0)] c=[{WCT{RemoteToken{fadc043 Task{ac7eed2 #1 type=home}}} m=TO_FRONT f=SHOW_WALLPAPER|MOVE_TO_TOP leash=Surface(name=Task=1)/@0xda1dc5e sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{WCT{RemoteToken{a1cd09b Task{c14a0fa #19 type=standard A=10192:com.resolute.browser}}} m=CLOSE f=NONE leash=Surface(name=Task=19)/@0x96ca395 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0},{null m=TO_FRONT f=IS_WALLPAPER leash=Surface(name=WallpaperWindowToken{7e88a2d token=android.os.Binder@2927944})/@0xa958650 sb=Rect(0, 0 - 320, 640) eb=Rect(0, 0 - 320, 640) d=0}]}
+12-13 20:16:52.668 W/InputManager-JNI(  524): Input channel object '99c749e Splash Screen com.resolute.browser (client)' was disposed without first being removed with the input manager!
+12-13 20:16:53.090 W/ActivityTaskManager(  524): Activity top resumed state loss timeout for ActivityRecord{10aa725 u0 com.resolute.browser/com.google.android.apps.chrome.Main t-1 f}}

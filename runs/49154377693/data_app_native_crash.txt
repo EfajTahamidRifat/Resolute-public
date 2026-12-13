@@ -1,0 +1,414 @@
+Drop box contents: 78 entries
+Max entries: 1000
+Low priority rate limit period: 2000 ms
+Low priority tags: {data_app_wtf, keymaster, system_server_wtf, system_app_strictmode, system_app_wtf, system_server_strictmode, data_app_strictmode, netstats}
+Searching for: data_app_native_crash
+
+========================================
+2026-12-13 19:59:17 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 4476
+UID: 10192
+Frozen: false
+Flags: 0x30e83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 945
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:59:17.309921653+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 4476, tid: 4476, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 000000000000117c  rsi 000000000000117c
+    rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 19:59:54 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 5867
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 344
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 19:59:54.728730126+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 5867, tid: 5867, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 00000000000016eb  rsi 00000000000016eb
+    rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030eb8c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:01:28 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 6036
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 356
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:01:28.092078969+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 6036, tid: 6036, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001794  rsi 0000000000001794
+    rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ef1c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:02:58 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 6436
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 374
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:02:58.831943278+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 6436, tid: 6436, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001924  rsi 0000000000001924
+    rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030f02c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:04:59 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 6891
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 331
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:04:59.096181757+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 6891, tid: 6891, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001aeb  rsi 0000000000001aeb
+    rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ee2c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:07:53 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7011
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 334
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:07:53.447599512+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7011, tid: 7011, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001b63  rsi 0000000000001b63
+    rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ea9c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:09:48 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7090
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 335
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:09:47.994576944+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7090, tid: 7090, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000757002cdd050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001bb2  rsi 0000000000001bb2
+    rbp 0000757002cdd050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030eb0c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:12:15 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7169
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 327
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:12:15.289584071+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7169, tid: 7169, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001c01  rsi 0000000000001c01
+    rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:13:45 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7235
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 334
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:13:45.623862618+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7235, tid: 7235, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10d9050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001c43  rsi 0000000000001c43
+    rbp 0000756ff10d9050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030e9cc  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:14:04 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7347
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 343
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:14:04.150349086+0000
+Process uptime: 1s
+Cmdline: com.resolute.browser
+pid: 7347, tid: 7347, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001cb3  rsi 0000000000001cb3
+    rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ef2c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:15:47 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7759
+UID: 10192
+Frozen: false
+Flags: 0x30c83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 401
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:15:47.601481635+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7759, tid: 7759, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001e4f  rsi 0000000000001e4f
+    rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030eb9c  <anonymous:756cd2069000>
+
+========================================
+2026-12-13 20:16:52 data_app_native_crash (text, 1344 bytes)
+Process: com.resolute.browser
+PID: 7909
+UID: 10192
+Frozen: false
+Flags: 0x30e83e44
+Package: com.resolute.browser v815401899 (160.0.8195.35)
+Foreground: Yes
+Process-Runtime: 328
+Build: google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys
+Loading-Progress: 1.0
+Dropped-Count: 0
+
+*** *** *** *** *** *** *** *** *** *** *** *** *** *** *** ***
+Build fingerprint: 'google/sdk_gphone64_x86_64/emu64xa:14/UE1A.230829.050/12077443:userdebug/dev-keys'
+Revision: '0'
+ABI: 'x86_64'
+Timestamp: 2026-12-13 20:16:52.476225565+0000
+Process uptime: 2s
+Cmdline: com.resolute.browser
+pid: 7909, tid: 7909, name: esolute.browser  >>> com.resolute.browser <<<
+uid: 10192
+signal 4 (SIGILL), code -6 (SI_TKILL), fault addr --------
+    rax 0000000000000000  rbx 0000756ff10db050  rcx 0000756ff5352f77  rdx 0000000000000004
+    r8  0000000000000001  r9  0000000000000001  r10 00007fffc1f1b0a0  r11 0000000000000202
+    r12 0000756d2efc4010  r13 0000756ce1de97f1  r14 0000000000000002  r15 0000756ce11f0580
+    rdi 0000000000001ee5  rsi 0000000000001ee5
+    rbp 0000756ff10db050  rsp 00007fffc1f05668  rip 0000756ff5352f77
+2 total frames
+backtrace:
+      #00 pc 00000000000b7f77  /apex/com.android.runtime/lib64/bionic/libc.so (tgkill+7) (BuildId: fa337969c798946280caa45e2d71a2e7)
+      #01 pc 000000000030ee5c  <anonymous:756cd2069000>
+
