@@ -1,0 +1,44 @@
+# Diagnosis helper: compares the native library of two public Resolute APKs
+# (e.g. a working and a crashing build): CPU instruction families used, ELF
+# headers/notes and alignment. Prints counts only.
+name: Compare APK native code
+
+on:
+  workflow_dispatch:
+    inputs:
+      good: {description: "URL of the working APK", required: true}
+      bad: {description: "URL of the crashing APK", required: true}
+
+permissions:
+  contents: read
+
+jobs:
+  compare:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Tools
+        run: sudo apt-get install -y -qq llvm binutils-aarch64-linux-gnu >/dev/null 2>&1 || sudo apt-get install -y -qq llvm >/dev/null
+      - name: Compare
+        env:
+          GOOD: ${{ inputs.good }}
+          BAD: ${{ inputs.bad }}
+        run: |
+          for n in good bad; do
+            u=$([ $n = good ] && echo "$GOOD" || echo "$BAD")
+            [[ "$u" =~ ^https://github\.com/EfajTahamidRifat/Resolute-public/releases/download/ ]] || { echo "only Resolute-public releases"; exit 1; }
+            curl -fsSL -o $n.apk "$u"; mkdir $n; unzip -q $n.apk 'lib/*' -d $n
+            echo "== $n: $(basename "$u")"; find $n/lib -name '*.so' -printf '%s %p\n'
+          done
+          for n in good bad; do
+            so=$(find $n/lib/arm64-v8a -name 'lib*chrome*.so' -o -name 'libmonochrome*.so' | head -1)
+            echo; echo "################ $n: $so"
+            llvm-readelf -h "$so" | grep -E "Flags|Machine|Type"
+            llvm-readelf -n "$so" | grep -iE "property|aarch64|bti|pac|Note" | head -8
+            llvm-readelf -l "$so" | grep -E "LOAD|GNU_RELRO|Align" | head -8
+            llvm-readelf -S "$so" | grep -E "relr|\.init_array|\.text " | head -6
+            llvm-objdump -d --no-show-raw-insn --mattr=+all "$so" 2>/dev/null | awk '{print $2}' > ops.$n
+            echo "instructions: $(wc -l < ops.$n)"
+            for pat in '^(ldadd|ldclr|ldeor|ldset|swp|cas)' '^(sdot|udot)$' '^(smmla|ummla|usmmla|bfdot|bfmmla)' '^crc32' '^(pacia|autia|paciasp|autiasp|bti)' '^(ldapr|ldaprb|ldaprh)' '^(rcpc|stlur|ldapur)' '^(fcvtzs|fmla)' '^(ld1d|st1d|whilelo|ptrue|sve)' '^(irg|stg|ldg|addg|subg)' '^(ldraa|ldrab|retaa|retab|blraa)' '^(cpyf|cpyp|setp|setm)' '^(rdsvl|smstart|smstop|addha)' ; do
+              printf '  %-50s %s\n' "$pat" "$(grep -Ec "$pat" ops.$n)"
+            done
+          done
