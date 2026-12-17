@@ -7,10 +7,12 @@ on:
   workflow_dispatch:
     inputs:
       good: {description: "URL of the working APK", required: true}
-      bad: {description: "URL of the crashing APK", required: true}
+      bad: {description: "URL of the APK to check (or leave empty and give bad_run_id)", default: ""}
+      bad_run_id: {description: "Or: a Build Chromium APK run ID (uses its resolute-chromium-arm64 artifact)", default: ""}
 
 permissions:
   contents: read
+  actions: read
 
 jobs:
   compare:
@@ -18,6 +20,14 @@ jobs:
     steps:
       - name: Tools
         run: sudo apt-get install -y -qq llvm binutils-aarch64-linux-gnu >/dev/null 2>&1 || sudo apt-get install -y -qq llvm >/dev/null
+      - name: Get the build artifact
+        if: inputs.bad_run_id != ''
+        uses: actions/download-artifact@v8
+        with:
+          name: resolute-chromium-arm64
+          path: badart
+          run-id: ${{ inputs.bad_run_id }}
+          github-token: ${{ github.token }}
       - name: Compare
         env:
           GOOD: ${{ inputs.good }}
@@ -25,8 +35,14 @@ jobs:
         run: |
           for n in good bad; do
             u=$([ $n = good ] && echo "$GOOD" || echo "$BAD")
-            [[ "$u" =~ ^https://github\.com/EfajTahamidRifat/Resolute-public/releases/download/ ]] || { echo "only Resolute-public releases"; exit 1; }
-            curl -fsSL -o $n.apk "$u"; mkdir $n; unzip -q $n.apk 'lib/*' -d $n
+            if [ $n = bad ] && [ -z "$u" ]; then
+              a=$(find badart -name '*.apk' | head -1); [ -n "$a" ] || { echo "no APK in the artifact"; exit 1; }
+              cp "$a" bad.apk; u="$a"
+            else
+              [[ "$u" =~ ^https://github\.com/EfajTahamidRifat/Resolute-public/releases/download/ ]] || { echo "only Resolute-public releases"; exit 1; }
+              curl -fsSL -o $n.apk "$u"
+            fi
+            mkdir $n; unzip -q $n.apk 'lib/*' -d $n
             echo "== $n: $(basename "$u")"; find $n/lib -name '*.so' -printf '%s %p\n'
           done
           for n in good bad; do
@@ -42,3 +58,11 @@ jobs:
               printf '  %-50s %s\n' "$pat" "$(grep -Ec "$pat" ops.$n)"
             done
           done
+      - name: Phone CPU check (Armv8.0 phones must work)
+        run: |
+          l=$(grep -Ec '^(ldapr|ldaprb|ldaprh)' ops.bad); a=$(grep -Ec '^(ldadd|ldclr|ldeor|ldset|swp|cas)' ops.bad)
+          echo "checked APK: LDAPR=$l, LSE atomics=$a" | tee -a "$GITHUB_STEP_SUMMARY"
+          if [ "$l" -gt 1000 ] || [ "$a" -gt 5000 ]; then
+            echo "::error::This APK needs a newer CPU (Armv8.2) and will crash on older phones. Do not release it."; exit 1
+          fi
+          echo "OK: safe for Armv8.0 phones" | tee -a "$GITHUB_STEP_SUMMARY"
