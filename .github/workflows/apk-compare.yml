@@ -60,7 +60,7 @@ jobs:
           done
       - name: Phone CPU check (Armv8.0 phones must work)
         run: |
-          l=$(grep -Ec '^(ldapr|ldaprb|ldaprh)' ops.bad); a=$(grep -Ec '^(ldadd|ldclr|ldeor|ldset|swp|cas)' ops.bad)
+          l=$(grep -Ec '^(ldapr|ldaprb|ldaprh)' ops.bad || true); a=$(grep -Ec '^(ldadd|ldclr|ldeor|ldset|swp|cas)' ops.bad || true)
           echo "checked APK: LDAPR=$l, LSE atomics=$a" | tee -a "$GITHUB_STEP_SUMMARY"
           if [ "$l" -gt 1000 ] || [ "$a" -gt 5000 ]; then
             echo "::error::This APK needs a newer CPU (Armv8.2) and will crash on older phones. Do not release it."; exit 1
